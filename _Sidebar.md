@@ -1,4 +1,4 @@
 ## BlueBear Wiki
 
-** Introduction **
-BlueBear FAQ
+**Introduction**
+* BlueBear FAQ
