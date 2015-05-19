@@ -4,4 +4,4 @@
 * BlueBear FAQ
 
 **Technical Documents**
-* BlueBear Lot/Lot File Loader
+* [[BlueBear Lot/Lot File Loader|BBLT-Lot-Format]]
