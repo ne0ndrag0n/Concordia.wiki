@@ -1,7 +1,6 @@
 # BlueBear Lot Format
 
 ## Basic File Format
-
 Endianness - Big
 
 * u32 - "BBLT" magic number
@@ -18,4 +17,5 @@ This u32 identifies the file format.
 * u32 - Number of bytes in the tile graphic table
 * Tile graphic table (format tbd)
 
-
+## Object Instance Table (OIT)
+The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
