@@ -8,13 +8,9 @@ Endianness - Big
 This u32 identifies the file format.
 * u8 - Floor X dimension
 * u8 - Floor Y dimension
-* u8 - Number of stories
-
-This determines the number of Floor structures that will be created.
-* u8 - Basement stories
-This determines the number of Floor structures that will be treated as subterranean stories (starting from floor 0). In normal gameplay, this is one or two, but in theory you could have up to 255 underground stories. Subterranean stories have terrain type as TERRAIN_UNDERGROUND, the UI dims to dark, and you cannot walk outside the walls of the floor or place doors within.
-* u8 - Terrain type
-This maps to the terrain types listed in enum TerrainType in bluebear.hpp. It cannot be TERRAIN_UNDERGROUND. 
+* u8 - Number of stories - This determines the number of Floor structures that will be created.
+* u8 - Basement stories - This determines the number of Floor structures that will be treated as subterranean stories (starting from floor 0). In normal gameplay, this is one or two, but in theory you could have up to 255 underground stories. Subterranean stories have terrain type as TERRAIN_UNDERGROUND, the UI dims to dark, and you cannot walk outside the walls of the floor or place doors within.
+* u8 - Terrain type - This maps to the terrain types listed in enum TerrainType in bluebear.hpp. It cannot be TERRAIN_UNDERGROUND (this is undefined behaviour). 
 * u32 - Number of bytes in the object table
 * string... - Strings denoting object table. The first string is entry 0, the second string is entry 1...
 * u32 - Number of bytes in the object instance table
