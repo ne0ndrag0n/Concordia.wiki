@@ -18,4 +18,4 @@ This u32 identifies the file format.
 * Tile graphic table (format tbd)
 
 ## Object Instance Table (OIT)
-The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
+The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. Serialised object instances stored in the OIT in a file are refered to as **File Object Packages** (FOPs). This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
