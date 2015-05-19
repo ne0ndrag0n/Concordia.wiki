@@ -2,6 +2,8 @@
 
 ## Basic File Format
 
+As of now, I have this Big endian. Intel is Little endian, and is probably the only platform this will ever be ported to, so investigate having structures put into Little endian format.
+
 * [ 42 42 4C 54 ] - "BBLT" magic number
 * byte - Floor X dimension
 * u8 - Floor Y dimension
