@@ -28,3 +28,7 @@ Every FOP begins with one 16-bit unsigned integer describing the number of entri
 u8 value  |Type
 ----------|-------
 00        |nil
+01        |boolean
+02        |number
+03        |string
+04        |table
