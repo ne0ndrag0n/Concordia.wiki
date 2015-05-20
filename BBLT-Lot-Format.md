@@ -21,3 +21,7 @@ This u32 identifies the file format.
 The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. Serialised object instances stored in the file's OIT are refered to as **File Object Packages** (FOPs). This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
 ### File Object Packages
 FOPs are nothing more than serialised Lua tables. They are used to construct a new object instance with a state identical to the one pre-serialisation. When a lot is loaded into memory, BlueBear takes the FOP's keys and sets each respective key in the object instance to the key's value in the FOP table (in the default "marshal" method). When a lot is saved, an "unmarshal" method returns a table which will be saved to the file as a FOP.
+
+TEST  |  TEST
+------|-------
+gdrg  |   htht
