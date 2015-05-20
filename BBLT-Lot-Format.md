@@ -12,9 +12,7 @@ This u32 identifies the file format.
 * u8 - Terrain type - This maps to the terrain types listed in enum TerrainType in bluebear.hpp. It cannot be TERRAIN_UNDERGROUND (this is undefined behaviour). 
 * u32 - Number of bytes in the object table
 * string... - Strings denoting object table. The first string is entry 0, the second string is entry 1...
-* u32 - Number of bytes in the object instance table
 * Object instance table (format tbd)
-* u32 - Number of bytes in the tile graphic table
 * Tile graphic table (format tbd)
 
 ## Object Instance Table (OIT)
