@@ -16,11 +16,11 @@ Endianness - Big
 * Tile graphic table (format tbd)
 
 ## Object Instance Table (OIT)
-The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. Serialised object instances stored in the file's OIT are refered to as **File Object Packages** (FOPs). This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
-### File Object Packages
-FOPs are nothing more than serialised Lua tables. They are used to construct a new object instance with a state identical to the one pre-serialisation. When a lot is loaded into memory, BlueBear takes the FOP's keys for each lot object and sets each respective key in the object instance to the key's value in the FOP table (in the default "unmarshal" method). When a lot is saved, each object's "marshal" method returns a table which will be saved to the file as a FOP.
+The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. Serialised object instances stored in the file's OIT are refered to as **Pickled Object Packages** (POPs). This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
+### Pickled Object Packages
+POPs are nothing more than serialised Lua tables. They are used to construct a new object instance with a state identical to the one pre-serialisation. When a lot is loaded into memory, BlueBear takes the POP's keys for each lot object and sets each respective key in the object instance to the key's value in the POP table (in the default "unmarshal" method). When a lot is saved, each object's "marshal" method returns a table which will be saved to the file as a POP.
 
-Every FOP begins with one 16-bit unsigned integer describing the number of entries in the table. 
+Every POP begins with one 16-bit unsigned integer describing the number of entries in the table. 
 
 #### Lua type codes
 u8 value  |Type
