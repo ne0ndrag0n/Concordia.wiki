@@ -31,6 +31,8 @@ u8 value  |Type
 03        |string
 04        |table
 
+Types not listed here cannot be serialised, and will silently be ignored.
+
 #### Example POP
 The following Lua table:
 { nilval = nil, boolval = true, 3, "s", { nestedtable = nil } }
