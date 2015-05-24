@@ -42,3 +42,4 @@ Shall serialise to:
 
 ## Technical Notes
 * Use Lua itself with the methods provided in system/bblib.lua to implement marshalling and unmarshalling object instances within lots. Lua allows the representation of unprintable character codes in strings using the \xNN escape code. _bblib.serialise will return a Lua string (to be converted to a char* when in C++) and _bblib.unserialise will take a string and build a table.
+* Getting the bytes representation of a Lua number can be tricky. Explore ways to turn a double such as "3" into the IEEE byte array behind it.
