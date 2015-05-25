@@ -25,7 +25,9 @@ The OIT contains the information required to assemble BlueBear objects at runtim
 ### Pickled Object Packages
 POPs are nothing more than serialised Lua tables. They are used to construct a new object instance with a state identical to the one pre-serialisation. When a lot is loaded into memory, BlueBear takes the POP's keys for each lot object and sets each respective key in the object instance to the key's value in the POP table (in the default "unmarshal" method). When a lot is saved, each object's "marshal" method returns a table which will be saved to the file as a POP.
 
-Every POP begins with one 16-bit integer: this is the corresponding entry in the Each entry in the table consists of a Lua type code, key string, data length, and data.
+Every POP begins with one 16-bit integer: this is the corresponding entry in the ODT that indicates the type of object. These objects are expected to be present in the engine when the game loads; the behavior if they are not present is not part of this specification. 
+
+The remaining bytes describe the table that will be used to construct an instance of this object. Each entry in the table consists of a Lua type code, key string, data length, and data.
 
 #### Lua type codes
 u8 value  |Type
