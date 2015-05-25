@@ -27,7 +27,7 @@ POPs are nothing more than serialised Lua tables. They are used to construct a n
 
 Every POP begins with one 16-bit integer: this is the corresponding entry in the ODT that indicates the type of object. These objects are expected to be present in the engine when the game loads; the behavior if they are not present is not part of this specification. 
 
-The remaining bytes describe the table that will be used to construct an instance of this object. Each entry in the table consists of a Lua type code, key string, data length, and data.
+The remaining bytes describe the table that will be used to construct an instance of this object. Each entry in the table consists of a Lua type code, data length, and data.
 
 #### Lua type codes
 u8 value  |Type
