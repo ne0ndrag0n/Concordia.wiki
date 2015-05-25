@@ -10,17 +10,22 @@ Endianness - Big
 * u8 - Number of stories - This determines the number of Floor structures that will be created.
 * u8 - Basement stories - This determines the number of Floor structures that will be treated as subterranean stories (starting from floor 0). In normal gameplay, this is one or two, but in theory you could have up to 255 underground stories. Subterranean stories have terrain type as TERRAIN_UNDERGROUND, the UI dims to dark, and you cannot walk outside the walls of the floor or place doors within.
 * u8 - Terrain type - This maps to the terrain types listed in enum TerrainType in bluebear.hpp. It cannot be TERRAIN_UNDERGROUND (this is undefined behaviour). 
-* u32 - Number of bytes in the object table
-* string... - Strings denoting object table. The first string is entry 0, the second string is entry 1...
-* Object instance table (format tbd)
-* Tile graphic table (format tbd)
+* u32 - Number of bytes in the Object Definition Table (ODT)
+* Object Definition Table
+* u32 - Number of bytes in the Object Instance Table
+* Object Instance Table
+* u32 - Number of bytes in the Tile Entity Table
+* Tile Entity Table
+
+## Object Definition Table (ODT)
+The ODT is a dictionary compression that denotes what kind of object each instance is (see below). It consists of nothing more than a series of null-terminated strings. The first string is object number zero, and Object Instance Table entries beginning with zero will correspond to this object type. The sequence continues, up to a maximum of 65,535 unique types of objects.
 
 ## Object Instance Table (OIT)
 The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. Serialised object instances stored in the file's OIT are refered to as **Pickled Object Packages** (POPs). This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
 ### Pickled Object Packages
 POPs are nothing more than serialised Lua tables. They are used to construct a new object instance with a state identical to the one pre-serialisation. When a lot is loaded into memory, BlueBear takes the POP's keys for each lot object and sets each respective key in the object instance to the key's value in the POP table (in the default "unmarshal" method). When a lot is saved, each object's "marshal" method returns a table which will be saved to the file as a POP.
 
-Every POP begins with one 16-bit unsigned integer describing the number of entries in the table. Each entry in the table consists of a Lua type code, key string, data length, and data.
+Every POP begins with one 16-bit integer: this is the corresponding entry in the Each entry in the table consists of a Lua type code, key string, data length, and data.
 
 #### Lua type codes
 u8 value  |Type
