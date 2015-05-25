@@ -3,4 +3,5 @@
 **Technical Documents**
 * [[BlueBear Lot/Lot File Loader|BBLT-Lot-Format]]
   * [[Basic File Format|BBLT-Lot-Format#basic-file-format]]
+  * [[Object Definition Table (ODT)|BBLT-Lot-Format#object-definition-table-odt]]
   * [[Object Instance Table (OIT)|BBLT-Lot-Format#object-instance-table-oit]]
