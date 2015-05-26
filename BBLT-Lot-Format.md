@@ -27,7 +27,7 @@ POPs are nothing more than serialised Lua tables. They are used to construct a n
 
 Every POP begins with one 16-bit integer: this is the corresponding entry in the ODT that indicates the type of object. These objects are expected to be present in the engine when the game loads; the behavior if they are not present is not part of this specification. 
 
-The remaining bytes describe the table that will be used to construct an instance of this object. Each entry in the table consists of a Lua type code, data length, and data.
+The remaining bytes describe the table that will be used to construct an instance of this object. Each entry in the table consists of a Lua type code, key name, then data.
 
 #### Lua type codes
 u8 value  |Type
@@ -41,12 +41,13 @@ u8 value  |Type
 Types not listed here cannot be serialised, and will silently be ignored.
 
 #### Example POP
-The following Lua table:
-{ nilval = nil, boolval = true, 3, "s", { nestedtable = nil } }
 
-Shall serialise to:
-...
+[Table Size] [ Type [ Key? [ Key String? ] ] Key Value ]...
+
+{ a = nil, b = true, 3, "s", { c = nil } }
+
+[00 05] [00 01 61 00] [01 01 62 00 01] [02 00 33 00] [03 00 73 00] [04 00 [[00 01] [00 01 63 00]]]
 
 ## Technical Notes
 * Use Lua itself with the methods provided in system/bblib.lua to implement marshalling and unmarshalling object instances within lots. Lua allows the representation of unprintable character codes in strings using the \xNN escape code. _bblib.serialise will return a Lua string (to be converted to a char* when in C++) and _bblib.unserialise will take a string and build a table.
-* Getting the bytes representation of a Lua number can be tricky. Explore ways to turn a double such as "3" into the IEEE byte array behind it.
+* Number values are serialised as strings. There will be loss of precision; potential problem?
