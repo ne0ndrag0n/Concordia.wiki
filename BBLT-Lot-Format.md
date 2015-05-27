@@ -34,23 +34,22 @@ A POP instance concludes with u8 type FF.
 #### Lua type codes
 u8 value  |Type
 ----------|-------
-00        |nil
-01        |boolean
-02        |number
-03        |string
-04        |table
+00        |boolean
+01        |number
+02        |string
+03        |table
 
 Types not listed here cannot be serialised, and will silently be ignored.
 
 #### Example POP
 
-[Table Size] [ Type [ Key? [ Key String? ] ] Key Value ]...
+[Table Size] [ Type [ Key String ] Key Value ]...
 
 POP for an object of type "mipani.flowers" where "mipani.flowers" is ODT entry #1:
 
-```{ a = nil, b = true, 3, "s", { c = nil } }```
+```{ a = 1, b = true, c = "a", d = { a = "a" } }```
 
-```[00 01] [00 01 61 00] [01 01 62 00 01] [02 00 33 00] [03 00 73 00] [04 00 [[00 01] [00 01 63 00]]] [FF]```
+```[00 01] [01 61 00 31 00] [00 62 00 01] [02 63 00 61 00] [03 64 00 [02 61 00 61 00 FF]] [FF]```
 
 ## Technical Notes
 * Use Lua itself with the methods provided in system/bblib.lua to implement marshalling and unmarshalling object instances within lots. Lua allows the representation of unprintable character codes in strings using the \xNN escape code. _bblib.serialise will return a Lua string (to be converted to a char* when in C++) and _bblib.unserialise will take a string and build a table.
