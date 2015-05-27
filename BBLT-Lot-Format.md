@@ -42,9 +42,6 @@ u8 value  |Type
 Types not listed here cannot be serialised, and will silently be ignored.
 
 #### Example POP
-
-[Table Size] [ Type [ Key String ] Key Value ]...
-
 POP for an object of type "mipani.flowers" where "mipani.flowers" is ODT entry #1:
 
 ```{ a = 1, b = true, c = "a", d = { a = "a" } }```
