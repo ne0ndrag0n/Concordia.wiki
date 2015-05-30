@@ -29,7 +29,7 @@ Every POP begins with one 16-bit integer: this is the corresponding entry in the
 
 The remaining bytes describe the table that will be used to construct an instance of this object. Each entry in the table consists of a Lua type code, key name, then data.
 
-A POP instance concludes with u8 type FF.
+A POP table concludes with u8 type FF.
 
 #### Lua type codes
 u8 value  |Type
