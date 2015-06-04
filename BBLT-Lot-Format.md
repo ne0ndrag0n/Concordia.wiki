@@ -14,8 +14,6 @@ Endianness - Big
 * Object Definition Table
 * u32 - Number of bytes in the Object Instance Table
 * Object Instance Table
-* u32 - Number of bytes in the Tile Entity Table
-* Tile Entity Table
 
 ## Object Definition Table (ODT)
 The ODT is a dictionary compression that denotes what kind of object each instance is (see below). It consists of nothing more than a series of null-terminated strings. The first string is object number zero, and Object Instance Table entries beginning with zero will correspond to this object type. The sequence continues, up to a maximum of 65,535 unique types of objects.
