@@ -10,3 +10,11 @@ BlueBear defines several objects in the Luasphere's global scope.
 
 ### bluebear.register_object
 ### bluebear.register_npc
+
+## _bbobjects
+
+This table stores all registered objects. This is an internal attribute and is not intended for use by end-user scripts.
+
+## _lotinsts
+
+This table stores the instances for each BlueBear object used by the current lot. This is an internal attribute and is not intended for use by end-user scripts.
