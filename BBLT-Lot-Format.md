@@ -12,7 +12,7 @@ Endianness - Big
 * u8 - Terrain type - This maps to the terrain types listed in enum TerrainType in bluebear.hpp. It cannot be TERRAIN_UNDERGROUND (this is undefined behaviour). 
 * u32 - Number of bytes in the Object Definition Table (ODT)
 * Object Definition Table
-* u32 - Number of bytes in the Object Instance Table
+* u32 - Number of entries in the Object Instance Table
 * Object Instance Table
 
 ## Object Definition Table (ODT)
