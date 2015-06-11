@@ -1,0 +1,31 @@
+**Dolls** are the people who live on and interact with objects across a lot.
+
+# High-Level Overview
+
+Dolls are player characters and non-player characters with various basic needs. Their interactions with the world and other dolls comprise the core tenet of BlueBear gameplay.
+
+Dolls are both user-controlled and artificially intelligent. It should be possible to leave the game alone and have dolls attend to their needs using available objects and resources on the lot. Simultaneously, it should be possible to entirely control a doll the user plays as, although if left alone, the doll should revert to appeasing its base instincts.
+
+## Traits
+
+Players may create dolls with a wide variety of traits. There should be enough permutations of traits so that very few (or even no) two dolls are alike. All player characters in the game are 2D sprites along four axes: this will need to be balanced against the cost of art commissions to produce each trait variation.
+
+### Height and Weight
+
+Dolls vary in both height and weight, providing a series of selectable body types. Should probably be restricted to a series of three steps of height (dwarf, normal, tall), and three steps of weight (anorexic, normal, obese).
+
+### Hair Style/Colour
+
+Probably going to go for five unique types of hair style. Repaletting hair should be trivial, so don't worry about hair colour as long as the greyscale model of the hair style is amenable to two to three shades of a particular colour. 
+
+### Age
+
+Dolls will have various age steps; these age steps will require different models for the player character as well.
+
+### Sex and Gender Identity
+
+"Transgender" seems to be a big thing lately, so shove in gender variance. Dolls can be male or female and have five modes of gender expression ranging from fully feminine to undifferentiated to fully masculine.
+
+### Clothing
+
+Clothing will be the most expensive part of providing each model, since clothing will need to fit height, weight, age, and gender metrics. Clothing can be repaletted as well to provide additional colours from the same sprite.
