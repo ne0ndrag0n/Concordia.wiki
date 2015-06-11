@@ -8,7 +8,7 @@ Dolls are both user-controlled and artificially intelligent. It should be possib
 
 ## Traits
 
-Players may create dolls with a wide variety of traits. There should be enough permutations of traits so that very few (or even no) two dolls are alike. All player characters in the game are 2D sprites along four axes: this will need to be balanced against the cost of art commissions to produce each trait variation.
+Players may create dolls with a wide variety of customisable traits. Some traits are immutable and intrinsic (like age). There should be enough permutations of traits so that very few (or even no) two dolls are alike. All player characters in the game are 2D sprites along four axes: this will need to be balanced against the cost of art commissions to produce each trait variation.
 
 ### Height and Weight
 
