@@ -28,8 +28,22 @@ Dolls will have various age steps; these age steps will require different models
 
 ### Sex and Gender Identity
 
-"Transgender" seems to be a big thing lately, so shove in gender variance. Dolls can be male or female and have five modes of gender expression ranging from fully feminine to undifferentiated to fully masculine.
+"Transgender" seems to be a big thing lately, so shove in gender variance. Dolls can be male or female and have five modes of gender expression ranging from fully feminine to undifferentiated to fully masculine. Gender expression may be better represented as part of personality.
 
 ### Clothing
 
 Clothing will be the most expensive part of providing each model, since clothing will need to fit height, weight, age, and gender metrics. Clothing can be repaletted as well to provide additional colours from the same sprite.
+
+## Personality
+
+Personality determines how the doll will act unattended. When objects broadcast what they offer to an NPC or inactive player character, these dimensions of personality are used to determine which broadcast the NPC should honour relative to its base needs. Each personality element ranges from 1 to 5, 5 being the maximum.
+
+### Lazy:Active
+
+This range determines how lazy a doll is. Laziness makes a doll more likely not to exercise, but also makes a doll go to great lengths to avoid doing mundane or routine tasks (in effect, giving "free" creativity). 
+
+### Logical:Creative
+
+This range determines whether or not a doll is logical, analytical, and mathematical as opposed to emotional and creative. 
+
+Male dolls and dolls with masculine gender variance are more likely to be logical and creative, whereas female dolls and dolls with feminine gender variance are more likely to be creative and emotional.
