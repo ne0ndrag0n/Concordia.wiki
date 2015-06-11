@@ -57,3 +57,9 @@ Male sex/masculine gender variance is more likely to be logical and creative, wh
 Extraversion describes how much this doll craves interaction with other dolls. Dolls with higher extraversion will grow lonelier quickly, while dolls who are more introverted will grow annoyed with repeat social interaction.
 
 Female sex/female gender variance is slightly more likely to have high extraversion.
+
+### Niceness
+
+Niceness determines how nice a doll is to other dolls. 
+
+This trait is unaffected by any intrinsic trait or other personality element.
