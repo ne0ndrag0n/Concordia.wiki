@@ -36,14 +36,24 @@ Clothing will be the most expensive part of providing each model, since clothing
 
 ## Personality
 
-Personality determines how the doll will act unattended. When objects broadcast what they offer to an NPC or inactive player character, these dimensions of personality are used to determine which broadcast the NPC should honour relative to its base needs. Each personality element ranges from 1 to 5, 5 being the maximum.
+Personality determines how the doll will interact with the world around it, what will be easier and harder for the doll, and what other types of dolls they best interact with. 
 
-### Lazy:Active
+When objects broadcast what they offer to an NPC or inactive player character, these dimensions of personality are used to determine which broadcast the NPC should honour relative to its base needs. Each personality element ranges from 1 to 5, 5 being the maximum.
+
+### Laziness
 
 This range determines how lazy a doll is. Laziness makes a doll more likely not to exercise, but also makes a doll go to great lengths to avoid doing mundane or routine tasks (in effect, giving "free" creativity). 
 
-### Logical:Creative
+Obese individuals are more likely to be lazier. Younger dolls are universally lazy, and lose one to two laziness points as they grow older.
+
+### Logicality
 
 This range determines whether or not a doll is logical, analytical, and mathematical as opposed to emotional and creative. 
 
-Male dolls and dolls with masculine gender variance are more likely to be logical and creative, whereas female dolls and dolls with feminine gender variance are more likely to be creative and emotional.
+Male sex/masculine gender variance is more likely to be logical and creative, whereas female sex/feminine gender variance is more likely to be creative and emotional. Younger ages are less logical, and logicality increases by one to two points as dolls grow older.
+
+### Extraversion
+
+Extraversion describes how much this doll craves interaction with other dolls. Dolls with higher extraversion will grow lonelier quickly, while dolls who are more introverted will grow annoyed with repeat social interaction.
+
+Female sex/female gender variance is slightly more likely to have high extraversion.
