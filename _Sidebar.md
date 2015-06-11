@@ -4,6 +4,7 @@
 * [[Dolls|Dolls]]
   * [[Overview|Dolls#high-level-overview]]
   * [[Traits|Dolls#traits]]
+    * [[Race|Dolls#race]]
     * [[Height and Weight|Dolls#height-and-weight]]
     * [[Hair Style/Colour|Dolls#hair-stylecolour]]
     * [[Age|Dolls#age]]
