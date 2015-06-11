@@ -1,6 +1,9 @@
 ## BlueBear Wiki
 
-**Technical Documents**
+**Game Aspects**
+* [[Dolls|Dolls]]
+
+**Technical Design**
 * [[BlueBear Engine|BlueBear-Engine]]
 * [[The Luasphere|The-Luasphere]]
 * [[BlueBear Lot/Lot File Loader|BBLT-Lot-Format]]
