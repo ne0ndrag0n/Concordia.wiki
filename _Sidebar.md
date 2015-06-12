@@ -1,6 +1,6 @@
 ## BlueBear Wiki
 
-**Concepts and High-Level Overviews**
+**High-Level Concepts**
 * [[Dolls|Dolls]]
   * [[Overview|Dolls#high-level-overview]]
     * [[Traits|Dolls#traits]]
