@@ -34,6 +34,8 @@ Dolls will have various age steps; these age steps will require different models
 
 Clothing will be the most expensive part of providing each model, since clothing will need to fit height, weight, age, and gender metrics. Clothing can be repaletted as well to provide additional colours from the same sprite.
 
+The type of clothing a doll is willing to wear depends on its personality and its traits. For example, normal male/female dolls will wear clothes congruent with their sex, while gender-variant dolls will be more willing to crossdress. Fat dolls will only wear clothes that can fit them. Dolls who are more creative are more likely to want "alternative" style fashion.
+
 ## Personality
 
 Personality determines how the doll will interact with the world around it, what will be easier and harder for the doll, and what other types of dolls they best interact with. 
