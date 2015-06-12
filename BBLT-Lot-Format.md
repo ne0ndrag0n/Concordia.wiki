@@ -10,7 +10,7 @@ Endianness - Big
 * u8 - Number of stories - This determines the number of Floor structures that will be created.
 * u8 - Basement stories - This determines the number of Floor structures that will be treated as subterranean stories (starting from floor 0). In normal gameplay, this is one or two, but in theory you could have up to 255 underground stories. Subterranean stories have terrain type as TERRAIN_UNDERGROUND, the UI dims to dark, and you cannot walk outside the walls of the floor or place doors within.
 * u8 - Terrain type - This maps to the terrain types listed in enum TerrainType in bluebear.hpp. It cannot be TERRAIN_UNDERGROUND (this is undefined behaviour). 
-* u32 - Lot time. Current millisecond-based time of the week for this lot.
+* u32 - Lot time. Current ticks level for this lot.
 * u32 - Number of bytes in the Object Definition Table (ODT)
 * Object Definition Table
 * u32 - Number of entries in the Object Instance Table
