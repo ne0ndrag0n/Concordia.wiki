@@ -1,6 +1,6 @@
 ## BlueBear Wiki
 
-**Game Aspects**
+**Concepts and High-Level Overviews**
 * [[Dolls|Dolls]]
   * [[Overview|Dolls#high-level-overview]]
     * [[Traits|Dolls#traits]]
