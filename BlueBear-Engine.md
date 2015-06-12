@@ -9,8 +9,8 @@ The `_sys` table exists on every object instance and holds crucial information f
 
 # World Time
 
-World time is a uint32_t based on an epoch of milliseconds since "Sunday". Sunday begins at 0, and Saturday ends at 604,800,000. Every sunday morning, the epoch resets to zero. 8p to 6a is night, 6a to 8a is dawn, 8a to 6p is daytime, 6p to 8p is dusk. Each lot has one u32 field describing the current lot time.
+World time is a uint32_t based on an epoch of ticks since "Sunday". Sunday begins at 0, and Saturday ends at 604,800,000. Every sunday morning, the epoch resets to zero. 8p to 6a is night, 6a to 8a is dawn, 8a to 6p is daytime, 6p to 8p is dusk. Each lot has one u32 field describing the current lot time.
 
 ## Tracking World Time
 
-World time is not guaranteed to be incremented at a uniform pace; rather, it depends on two factors. The first, and most important, is the execution time of each script. The second is the set speed of the game, which is either normal or "turbo".
+World time is ticks; it is not guaranteed to be incremented at a uniform pace. Rather, it depends on two factors. The first, and most important, is the execution time of each script. The second is the set speed of the game, which is either normal or "turbo". At turbo speed, ten ticks are added to each increment as opposed to one.
