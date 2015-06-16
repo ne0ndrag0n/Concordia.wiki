@@ -9,8 +9,8 @@
 **Technical Design**
 * [[BlueBear Engine|BlueBear-Engine]]
 * [[The Luasphere|The-Luasphere]]
-  * [[Luasphere Globals|Luasphere-Globals]]
-  * [[Luasphere Helpers|Luasphere-Helpers]]
+  * [[Luasphere Globals|Luasphere-globals]]
+  * [[Luasphere Helpers|Luasphere-helpers]]
 * [[BBLT Lot Format|BBLT-Lot-Format]]
   * [[Basic File Format|BBLT-Lot-Format#basic-file-format]]
   * [[Object Definition Table (ODT)|BBLT-Lot-Format#object-definition-table-odt]]
