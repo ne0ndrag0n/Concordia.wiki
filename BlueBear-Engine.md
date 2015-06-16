@@ -11,7 +11,7 @@ The `_sys` table exists on every object instance and holds crucial information f
 
 World time is a uint32_t based on an epoch of ticks since "Sunday". Sunday begins at 0, and Saturday ends at 604,800,000. Every sunday morning, the epoch resets to zero. 8p to 6a is night, 6a to 8a is dawn, 8a to 6p is daytime, 6p to 8p is dusk. Each lot has one u32 field describing the current lot time.
 
-After 604,800,000 ticks (or greater), the world should reset to zero. If there are object deadlines that exceed 604,800,000, the difference should be applied to zero and that should be used as the next object execution deadline.
+After 604,800,000 ticks (or greater), the world should reset to zero. At this point, we can increment one week on a lot calendar if we decide to go with an in-game calendar. If there are object deadlines that exceed 604,800,000, the difference should be applied to zero and that should be used as the next object execution deadline.
 
 ## Tracking World Time
 
