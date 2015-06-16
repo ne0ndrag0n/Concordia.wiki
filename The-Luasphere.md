@@ -18,7 +18,7 @@ Semiglobals are useful to build object types that share actions and other charac
 
 ### bluebear.register_object_from_semiglobal( semiglobalKey, key, objectTable )
 
-Extend an object from the given semiglobal class.
+Extend an object from the given semiglobal class. This is probably one you'll use frequently.
 
 ### bluebear.register_npc( key, objectTable )
 This function is similar to object, but defines a new NPC.
