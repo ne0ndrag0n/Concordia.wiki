@@ -35,9 +35,13 @@ Helpers are passed as automatic arguments to an object's main() and init() funct
 
 This is the reference to the own object we are in; it is used to transform Lua's table structure into an object container and is part of an OOP pattern in Lua.
 
+## player
+
+For actions only. Contains a Lua API to the currently selected BlueBear::Player (or the player that initiated this action).
+
 ## lot
 
-Contains a Lua API to the current in-game lot. This object is used to interface with other objects placed on the current lot, and contains multiple helper functions to help you use other objects on the lot.
+Contains a Lua API to the current in-game lot (BlueBear::Lot). This object is used to interface with other objects placed on the current lot, and contains multiple helper functions to help you use other objects on the lot.
 
 ### lot.get_all_objects()
 
