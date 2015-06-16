@@ -8,7 +8,7 @@ Templates are singly identified using a unique string; they do not follow the `a
 
 # Template Base
 
-## `super`
+## super
 
 This object is appled to classes that extend a template. It is simply a static class reference to the superclass.
 
