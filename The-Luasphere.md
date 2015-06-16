@@ -16,7 +16,7 @@ Registers a class of objects (to avoid confusion, classes of Lot objects are ref
 
 Semiglobals are useful to build object types that share actions and other characteristics. For example, all plants have a water level and "Water"/"Replant" actions, but a carnivorous killer plant may have an action that eats dolls that try to water it 1 out of every 100 times. In this case, you would register "author.carnivorousplant" against the "mipani.plant" semiglobal, and only specify the custom behaviour that randomly eats and kills dolls every 100 waterings.
 
-### bluebear.extend_object( semiglobalKey, key, objectTable )
+### bluebear.register_object_from_semiglobal( semiglobalKey, key, objectTable )
 
 Extend an object from the given semiglobal class.
 
@@ -24,7 +24,7 @@ Extend an object from the given semiglobal class.
 This function is similar to object, but defines a new NPC.
 
 ### bluebear.register_npc_semiglobal( semiglobalKey, objectTable )
-### bluebear.extend_npc( semiglobalKey, objectTable )
+### bluebear.register_npc_from_semiglobal( semiglobalKey, objectTable )
 The concept of semiglobals carries over to NPCs as well.
 
 ## _bbobjects
