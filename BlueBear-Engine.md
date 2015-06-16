@@ -13,7 +13,7 @@ The _cid is the object's uniquely identifiable token. This is mainly used intern
 
 ## type
 
-`type` is the identifier that this object's class was registered under using `bluebear.register_object` or `bluebear.register_object_from_semiglobal`. 
+`type` is the identifier that this object's class was registered under using `bluebear.register_object` or `bluebear.register_object_from_semiglobal`. This field is used to search for objects to act upon when in a lot's `main()` function, using the `lot` helper object.
 
 # World Time
 
