@@ -1,4 +1,6 @@
-# BlueBear Lot Format
+# BBLT Lot Format
+
+The lot is where the magic happens; it contains all the floors and object instances the game engine uses to render and run your game! The lots are loaded and saved into a binary file format known as BBLT. In general, BBLT is designed to contain everything needed to quickly set up the game engine and lot instances, as well as contain the object serialisations required to save and load individual object instances on the lot.
 
 ## Basic File Format
 Endianness - Big
