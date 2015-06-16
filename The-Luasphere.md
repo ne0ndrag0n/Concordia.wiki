@@ -26,3 +26,23 @@ This table stores all registered objects. This is an internal attribute and is n
 ## _lotinsts
 
 This table stores the instances for each BlueBear object used by the current lot. This is an internal attribute and is not intended for use by end-user scripts.
+
+# Luasphere Helpers
+
+Helpers are passed as automatic arguments to an object's main() and init() functions, as well as their action callbacks.
+
+## self
+
+This is the reference to the own object we are in; it is used to transform Lua's table structure into an object container and is part of an OOP pattern in Lua.
+
+## lot
+
+Contains a Lua API to the current in-game lot. This object is used to interface with other objects placed on the current lot, and contains multiple helper functions to help you use other objects on the lot.
+
+### lot.get_all_objects()
+
+Gets every object instance on the lot (including yours).
+
+### lot.get_objects_by_type( type )
+
+Gets every object of type "type". A type is the ID that the object is first registered under when the game engine is loaded.
