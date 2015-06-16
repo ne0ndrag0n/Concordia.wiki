@@ -14,7 +14,7 @@ Registers an object directly. Use this if your object does not extend any existi
 ### bluebear.register_object_template( templateKey, objectTable )
 Registers an _object template_. Object templates are Lua classes that are not directly instantiated, but rather _extended_ to create categories of objects (such as chairs, aquariums, televisions, etc). A template contains all logic and constants required for objects of its category, together with a _super reference to itself.
 
-### bluebear.extend_object_template( templateKey, objectTable )
+### bluebear.register_object_from_template( kay, templateKey, objectTable )
 Gets a registered object template from templateKey. objectTable will inherit this template.
 
 
