@@ -12,4 +12,4 @@ Templates are singly identified using a unique string; they do not follow the `a
 
 This object is appled to classes that extend a template. It is simply a static class reference to the superclass.
 
-`super` is what you will use to get the _behaviour_ of object templates. For instance, a plant template will decrement its water level in the template's `main()` method; if you wish to do anything else, you would call `self.supercall( 'main', ...)`, save its return ticks to a local, do additional logic, and return the local.
+`super` is what you will use to get the _behaviour_ of object templates. For instance, a plant template will decrement its water level in the template's `main()` method; if you wish to do anything else, you would call `self.supercall( 'main', ... )`, save its return ticks to a local, do additional logic, and return the local.
