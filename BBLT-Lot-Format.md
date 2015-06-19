@@ -53,7 +53,7 @@ POP for an object of type "mipani.flowers" where "mipani.flowers" is ODT entry #
 
 ```{ a = 1, b = true, c = "a", d = { a = "a" } }```
 
-```[[00 01] [00 18]] [01 61 00 31 00] [00 62 00 01] [02 63 00 61 00] [03 64 00 [02 61 00 61 00 FF]] [FF]```
+```[[00] [00 01] [00 18]] [01 61 00 31 00] [00 62 00 01] [02 63 00 61 00] [03 64 00 [02 61 00 61 00 FF]] [FF]```
 
 ## Technical Notes
 * Use Lua itself with the methods provided in system/bblib.lua to implement marshalling and unmarshalling object instances within lots. Lua allows the representation of unprintable character codes in strings using the \xNN escape code. _bblib.serialise will return a Lua string (to be converted to a char* when in C++) and _bblib.unserialise will take a string and build a table.
