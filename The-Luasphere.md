@@ -17,6 +17,9 @@ Registers an _object template_. Object templates are Lua classes that are not di
 ### bluebear.register_object_from_template( kay, templateKey, objectTable )
 Gets a registered object template from templateKey. objectTable will inherit this template.
 
+### bluebear.register_personality_trait( trait_name, trait_description )
+Registers a personality trait type usable on players and NPCs.
+
 
 ## _bbobjects
 
