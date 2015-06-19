@@ -8,7 +8,7 @@
 
 **Technical Design**
 * [[BlueBear Engine|BlueBear-Engine]]
-* [[(Non) Player Characters|%5BNon%5D-Player-Characters]]
+* [[(Non) Player Characters|(Non)-Player-Characters]]
 * [[The Luasphere|The-Luasphere]]
   * [[Luasphere Globals|The-Luasphere#luasphere-globals]]
   * [[Luasphere Helpers|The-Luasphere#luasphere-helpers]]
