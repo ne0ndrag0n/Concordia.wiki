@@ -1,4 +1,4 @@
-**Player Characters** are BlueBear's implementation of Dolls.
+**Player Characters** are BlueBear's implementation of Dolls. **Non-Player Characters** (NPCs) are Player Characters that the user cannot interact with.
 
 # Overview
 
