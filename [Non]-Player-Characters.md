@@ -1,0 +1,1 @@
+**Player Characters** are BlueBear's implementation of Dolls.
