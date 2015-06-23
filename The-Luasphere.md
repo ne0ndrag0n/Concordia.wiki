@@ -24,13 +24,17 @@ Registers a personality trait type usable on players and NPCs.
 Registers a motive you may attach to one or more Characters or Character Templates.
 
 
+## _classes
+
+This holds all registerable classes in the game. This includes objects, object templates, and motive tables.
+
 ## _bbobjects
 
-This table stores all registered objects. This is an internal attribute and is not intended for use by end-user scripts.
+_Deprecated._ This table stores all registered objects. This is an internal attribute and is not intended for use by end-user scripts.
 
 ## _lotinsts
 
-This table stores the instances for each BlueBear object used by the current lot. This is an internal attribute and is not intended for use by end-user scripts.
+_Deprecated._ This table stores the instances for each BlueBear object used by the current lot. This is an internal attribute and is not intended for use by end-user scripts.
 
 # Luasphere Helpers
 
