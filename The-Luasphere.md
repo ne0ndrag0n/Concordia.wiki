@@ -20,6 +20,9 @@ Gets a registered object template from templateKey. objectTable will inherit thi
 ### bluebear.register_personality_trait( trait_name, trait_description )
 Registers a personality trait type usable on players and NPCs.
 
+### bluebear.register_motive( motive_name, motive_table )
+Registers a motive you may attach to one or more Characters or Character Templates.
+
 
 ## _bbobjects
 
