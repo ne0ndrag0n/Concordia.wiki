@@ -25,8 +25,8 @@ The type definition specifies whether or not this ODT entry refers to a Characte
 ### Category Flag codes
 u8 value  |Type
 ----------|-------
-00        | Object (BlueBear::Objects such as chairs, tables, etc)
-01        | Character (Player Characters and NPCs)
+00        | Object 
+01        | Character 
 
 ## Object Instance Table (OIT)
 The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. Serialised object instances stored in the file's OIT are refered to as **Pickled Object Packages** (POPs). This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
