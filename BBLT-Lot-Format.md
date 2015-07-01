@@ -19,24 +19,25 @@ Endianness - Big
 * Object Instance Table
 
 ## Object Definition Table (ODT)
-The ODT is a dictionary compression that denotes what kind of object each instance is (see below). It consists of nothing more than a series of null-terminated strings. The first string is object number zero, and Object Instance Table entries beginning with zero will correspond to this object type. The sequence continues, up to a maximum of 65,535 unique types of objects.
+The ODT is a dictionary compression that denotes what kind of object each instance is (see below). It consists of nothing more than a series of null-terminated strings, preceded by a one-byte type definition. The first string is object number zero, and Object Instance Table entries beginning with zero will correspond to this object type. The sequence continues, up to a maximum of 65,535 unique types of objects.
+
+The type definition specifies whether or not this ODT entry refers to a Character, or an Object.
+### Category Flag codes
+u8 value  |Type
+----------|-------
+00        | Object (BlueBear::Objects such as chairs, tables, etc)
+01        | Character (Player Characters and NPCs)
 
 ## Object Instance Table (OIT)
 The OIT contains the information required to assemble BlueBear objects at runtime, restore their state and set the next main() execution schedule. Serialised object instances stored in the file's OIT are refered to as **Pickled Object Packages** (POPs). This requires a Lua serialiser and deserialiser, together with methods in each object that handle the serialisation of the object when it comes time to save the lot to file.
 ### Pickled Object Packages
 POPs are nothing more than serialised Lua tables preceded by a five-byte header. They are used to construct a new object instance with a state identical to the one pre-serialisation. When a lot is loaded into memory, BlueBear takes the POP's keys for each lot object and sets each respective key in the object instance to the key's value in the POP table (in the default "unmarshal" method). When a lot is saved, each object's "marshal" method returns a table which will be saved to the file as a POP.
 
-The POP header contains an 8-bit category flag and two 16-bit unsigned integers. POPs start with the Category Flag, which indicates (for now) whether or not a POP describes an Object, or a Character. Every POP contains one 16-bit integer: this is the corresponding entry in the ODT that indicates the type of object. These objects are expected to be present in the engine when the game loads; the behavior if they are not present is not part of this specification. The next 16-bit integer in the POP header is the length of the table; this means your Lua table storing object information cannot be greater than 65,535 bytes.
+The POP header contains two 16-bit unsigned integers. Every POP contains one 16-bit integer: this is the corresponding entry in the ODT that indicates the type of object. These objects are expected to be present in the engine when the game loads; the behavior if they are not present is not part of this specification. The next 16-bit integer in the POP header is the length of the table; this means your Lua table storing object information cannot be greater than 65,535 bytes.
 
 The remaining bytes describe the table that will be used to construct an instance of this object. Each entry in the table consists of a Lua type code, key name, then data.
 
 A POP table concludes with u8 type FF.
-
-#### Category Flag codes
-u8 value  |Type
-----------|-------
-00        | Object (BlueBear::Objects such as chairs, tables, etc)
-01        | Character (Player Characters and NPCs)
 
 #### Lua type codes
 u8 value  |Type
@@ -53,7 +54,7 @@ POP for an object of type "mipani.flowers" where "mipani.flowers" is ODT entry #
 
 ```{ a = 1, b = true, c = "a", d = { a = "a" } }```
 
-```[[00] [00 01] [00 18]] [01 61 00 31 00] [00 62 00 01] [02 63 00 61 00] [03 64 00 [02 61 00 61 00 FF]] [FF]```
+```[[00 01] [00 18]] [01 61 00 31 00] [00 62 00 01] [02 63 00 61 00] [03 64 00 [02 61 00 61 00 FF]] [FF]```
 
 ## Technical Notes
 * Use Lua itself with the methods provided in system/bblib.lua to implement marshalling and unmarshalling object instances within lots. Lua allows the representation of unprintable character codes in strings using the \xNN escape code. _bblib.serialise will return a Lua string (to be converted to a char* when in C++) and _bblib.unserialise will take a string and build a table.
