@@ -21,8 +21,8 @@ Endianness - Big
 ## Object Definition Table (ODT)
 The ODT is a dictionary compression that denotes what kind of object each instance is (see below). It consists of nothing more than a series of null-terminated strings, preceded by a one-byte type definition. The first string is object number zero, and Object Instance Table entries beginning with zero will correspond to this object type. The sequence continues, up to a maximum of 65,535 unique types of objects.
 
-The type definition specifies whether or not this ODT entry refers to a Character, or an Object.
-### Category Flag codes
+The type definition specifies whether or not this ODT entry refers to a Character, or an Object. They are directly casted to the enum type `BlueBear::LotEntityType`.
+### Type Definition codes
 u8 value  |Type
 ----------|-------
 00        | Object 
