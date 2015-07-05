@@ -1,4 +1,4 @@
-**Life Scenarios** govern the entire Lot and objects on it to provide a custom experience that rewards and punishes particular behaviours. They can be used to craft unique experiences based on a character or household's given "luck" in life.
+**Life Scenarios** are scripted sequences that can be used to control how players and objects interact with each other to create a unique life experience. They can be used to craft unique experiences based on a character or household's given "luck" in life. Life Scenarios can be used to make a household more prone to sickness and misfortune, good luck and riches, or make possible certain things like "hauntings" that turn appliances on and off (or make them deadly).
 
 # Implementation
 
