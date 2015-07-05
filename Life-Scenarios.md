@@ -1,0 +1,1 @@
+**Life Scenarios** govern the entire Lot and objects on it to provide a custom experience that rewards and punishes particular behaviours. They can be used to craft unique experiences based on the character's given luck.
