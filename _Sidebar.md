@@ -5,6 +5,7 @@
   * [[Overview|Dolls#high-level-overview]]
     * [[Traits|Dolls#traits]]
     * [[Personality|Dolls#personality]]
+* [[Life Scenarios|Life-Scenarios]]
 
 **Technical Design**
 * [[BlueBear Engine|BlueBear-Engine]]
