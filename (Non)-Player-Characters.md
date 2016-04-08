@@ -6,13 +6,7 @@ Player Characters, like Objects, have their behaviour defined in Lua. This allow
 
 ## Engine Design
 
-PCs and NPCs are registered with custom behavior like Objects, but with several key differences.
-
-Unlike objects, all player characters extend from a system-inbuilt root class known as "bluebear.base_doll". When you register your doll character, your class will automatically mix in with this class before it is created.
-
-### bluebear.base_doll
-
-`base_doll` provides both the designed structure and required entities for dolls. base_doll contains tables for things like innate attributes and personality traits, and methods used to transform them.
+PCs and NPCs are registered with custom behavior like Objects.
 
 ## Motives
 
