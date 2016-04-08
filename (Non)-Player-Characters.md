@@ -11,7 +11,3 @@ PCs and NPCs are registered with custom behavior like Objects.
 ## Motives
 
 **Motives** are the needs that drive an individual Character. Each class of character (or even character themself) contains their own types of Motives.
-
-### Registering a motive
-
-Call `bluebear.register_motive` to register a motive reusable in your user classes.
