@@ -14,6 +14,5 @@
   * [[Luasphere Globals|The-Luasphere#luasphere-globals]]
   * [[Luasphere Helpers|The-Luasphere#luasphere-helpers]]
 * [[Event Bus|Event-Bus]]
-* [[Templates|Object-&-NPC-Templates]]
 * [[Development Notes|Development-Notes]]
   * [[Quick Coding Style Guide|Development-Notes#quick-coding-style-guide]]
