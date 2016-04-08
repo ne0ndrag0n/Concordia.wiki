@@ -8,21 +8,10 @@ BlueBear defines several objects in the Luasphere's global scope.
 
 `bluebear` contains all operations that BlueBear scripts use to interface with the larger game system. These are mainly operations that allow you to specify custom behaviour in-game.
 
-### bluebear.register_object( key, objectTable )
-Registers an object directly. Use this if your object does not extend any existing template type of objects (lamps, chairs, etc.)
+### bluebear.register_class( key, objectTable )
+Register a class in BlueBear. "Key" is the namespace of your class, separated by dots. The final element is the name of your class.
 
-### bluebear.register_object_template( templateKey, objectTable )
-Registers an _object template_. Object templates are Lua classes that are not directly instantiated, but rather _extended_ to create categories of objects (such as chairs, aquariums, televisions, etc). A template contains all logic and constants required for objects of its category, together with a _super reference to itself.
-
-### bluebear.register_object_from_template( kay, templateKey, objectTable )
-Gets a registered object template from templateKey. objectTable will inherit this template.
-
-### bluebear.register_personality_trait( trait_name, trait_description )
-Registers a personality trait type usable on players and NPCs.
-
-### bluebear.register_motive( motive_name, motive_table )
-Registers a motive you may attach to one or more Characters or Character Templates.
-
+For example, "mipani.Flowers" registers a "Flowers" class in the "mipani" namespace.
 
 ## _classes
 
