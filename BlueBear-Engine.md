@@ -2,7 +2,7 @@ The **BlueBear Engine** loads and is responsible for governing the operation of 
 
 # Objects (Lot Entities)
 
-An accompanying `BlueBear::LotEntity` C++ wrapper is defined for every runnable lot entity and pushed onto the engine's "objects" std::vector. The `BlueBear::LotEntity` instance contains an index to Lua's global reference table, allowing us to re-reference the Lua object instance using this id.
+An accompanying `BlueBear::LotEntity` C++ wrapper is defined for every runnable Luasphere lot entity and pushed onto the engine's "objects" std::map. The `BlueBear::LotEntity` instance contains an index to Lua's global reference table, allowing us to re-reference the Lua object instance using this id.
 
 ## _sys table
 The `_sys` table exists on every object instance and holds crucial information for how the engine uses the object, such as the next scheduled `main()` execution time and which tiles the object has registered with the TileBoard. This table is automatically serialised and deserialised transparently when the object is saved to a BBLT Lot file.
@@ -10,10 +10,6 @@ The `_sys` table exists on every object instance and holds crucial information f
 ## _cid
 
 The _cid is the object's uniquely identifiable token. This is mainly used internally by the engine; you should not use it directly when developing mods or custom objects.
-
-## type
-
-`type` is the identifier that this object's class was registered under using `bluebear.register_object` or `bluebear.register_object_from_semiglobal`. This field is used to search for objects to act upon when in a lot's `main()` function, using the `lot` helper object.
 
 # World Time
 
