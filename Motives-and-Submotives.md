@@ -84,13 +84,13 @@ If Activity is at 10 or less for an extended period of time, your doll has an in
 
 #### Nutrition
 
-The Nutrition submotive details not how much your doll eats, but the *quality* of what it eats. Nutrition is increased by choosing better (and more expensive) foods like fruits and vegetables, and lessened by choosing foods like meats and candy.
+The Nutrition submotive details not how much your doll eats, but the *quality* of what it eats. Nutrition is increased by choosing better (and more expensive) foods like fruits and vegetables, and lessened by choosing foods like meats and candy. Nutrition may be bettered in spite of eating unhealthily, by using expensive supplements as well.
 
-If Nutrition is at 10 or less for an extended period of time, your doll has an increased probability of sickness, and an increased probability of serious health events such as stroke or sudden death. Additionally, poor nutrition will cause the Pain submotive to decay slightly when it ordinarily would not. Depending on Motive Modifiers such as Disability, Pain may also simply go away with time.
+If Nutrition is at 10 or less for an extended period of time, your doll has an increased probability of sickness, and an increased probability of serious health events such as stroke or sudden death. Additionally, poor nutrition will cause the Pain submotive to decay slightly when it ordinarily would not.
 
 #### Pain
 
-The Pain submotive ordinarily stays at 100 for most of the time, however, certain activities such as strenuous exercise may increase pain (muscle soreness after lifting, etc). Dolls with physical disabilities, or dolls that come back from the dentist, may also have naturally decaying Pain submotives. Pain may be remedied by taking pain medicines at a medicine cabinet or countertop drawer, however, a doll may grow addicted.
+The Pain submotive ordinarily stays at 100 for most of the time, however, certain activities such as strenuous exercise may increase pain (muscle soreness after lifting, etc). Dolls with physical disabilities, or dolls that come back from the dentist, may also have naturally decaying Pain submotives. Pain may be remedied by taking pain medicines at a medicine cabinet or countertop drawer, however, a doll may grow addicted. Depending on Motive Modifiers such as Disability, Pain may also simply go away with time.
 
 If Pain is at 10 or less (meaning worse pain) for an extended period of time, a doll may begin using hidden interactions on items around the house to attempt suicide. Engine-wise, these items advertise an immediate drop in the Pain submotive to dolls, but also kill the player. This includes overdosing on items in the medicine cabinet, sitting in running cars if they are in garages, and dropping hairdryers into the tub. The worse pain is and the longer it goes on, the more often your doll will autonomously choose suicidal interactions that will need to be manually cancelled by the player.
 
