@@ -26,9 +26,9 @@ Probably going to go for five unique types of hair style. Repaletting hair shoul
 
 Dolls will have various age steps; these age steps will require different models for the player character as well.
 
-### Sex and Gender Identity
+### Sex 
 
-"Transgender" seems to be a big thing lately, so shove in gender variance. Dolls can be male or female and have five modes of gender expression ranging from fully feminine to undifferentiated to fully masculine. Gender expression may be better represented as part of personality.
+Dolls can be either male or female; how closely they adhere to this falls under the "Gender" personality trait (see below).
 
 ### Clothing
 
@@ -42,26 +42,25 @@ Personality determines how the doll will interact with the world around it, what
 
 When objects broadcast what they offer to an NPC or inactive player character, these dimensions of personality are used to determine which broadcast the NPC should honour relative to its base needs. Each personality element ranges from 1 to 5, 5 being the maximum.
 
-### Laziness
+### Lazy/Active
+This range determines how lazy a doll is. Laziness makes a doll more likely not to exercise or select tasks requiring physical effort. 
 
-This range determines how lazy a doll is. Laziness makes a doll more likely not to exercise, but also makes a doll go to great lengths to avoid doing mundane or routine tasks (in effect, giving "free" creativity). 
+Obese individuals are more likely to be lazier. Younger dolls are inherently lazy, and lose one to two laziness points as they grow older.
 
-Obese individuals are more likely to be lazier. Younger dolls are universally lazy, and lose one to two laziness points as they grow older.
-
-### Logicality
+### Logical/Emotional
 
 This range determines whether or not a doll is logical, analytical, and mathematical as opposed to emotional and creative. 
 
-Male sex/masculine gender variance is more likely to be logical and creative, whereas female sex/feminine gender variance is more likely to be creative and emotional. Younger ages are less logical, and logicality increases by one to two points as dolls grow older.
+Male sex is more likely to be logical and creative, whereas female sex is more likely to be creative and emotional. Younger ages are less logical, and logicality increases by one to two points as dolls grow older.
 
-### Extraversion
+### Extrovert/Introvert
 
 Extraversion describes how much this doll craves interaction with other dolls. Dolls with higher extraversion will grow lonelier quickly, while dolls who are more introverted will grow annoyed with repeat social interaction.
 
-Female sex/female gender variance is slightly more likely to have high extraversion.
+### Nice/Mean
 
-### Niceness
+Niceness determines how nice a doll is to other dolls. This trait is unaffected by any intrinsic trait or other personality element.
 
-Niceness determines how nice a doll is to other dolls. 
+### Transgender/Cisgender
 
-This trait is unaffected by any intrinsic trait or other personality element.
+This is a **hidden** personality trait that dictates how comfortable a doll is with its assigned sex. Dolls are ordinarily 100% cisgender unless you use tucked-away features in the Doll Creator to make them more transgender. Transgender dolls are more likely to defy expectations of their assigned sex, such as clothing choices, preferences, and social interactions, making it more challenging to play as the character.
