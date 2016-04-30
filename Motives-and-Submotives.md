@@ -2,9 +2,11 @@ The life, health, and performance of a doll is strongly influenced by its **moti
 
 # Motives
 
-**Motives** are primary needs of the doll that need to be regularly fulfilled. They describe broad, general categories of needs that drive the character to live and thrive. The primary motives are **Nourishment**, **Hygiene**, **Bathroom**, **Fitness**, and **Emotion**. They represent physical and mental needs that add up to a general **Health score**.
+**Motives** are primary needs of the doll that need to be regularly fulfilled. They describe broad, general categories of needs that drive the character to live and thrive. The primary motives are **Nourishment**, **Beauty**, **Bathroom**, **Fitness**, and **Emotion**. They represent physical and mental needs that add up to a general **Health score**.
 
-**Submotives** are sub-categories of each motive that must be fulfilled using different categories of objects. For example, Nourishment includes both food and drink, and Hygiene includes "Smelliness" as well as Dental hygiene (see below).
+**Submotives** are sub-categories of each motive that must be fulfilled using different categories of objects. For example, Nourishment includes both food and drink, and Beauty includes "Smelliness" as well as Dental hygiene (see below).
+
+Both motives and submotives are ranked zero to 100, and are represented by progress bars that range from red to green.
 
 # List of motives and submotives
 
@@ -20,7 +22,28 @@ Nourishment represents what a doll must consume in order to stay healthy.
 
 The Food submotive is fulfilled by eating solid articles of food. These may be found in the refrigerator, or takeout ordered on the phone or computer. Healthier foods will fulfill hunger better, but are more expensive, and do not carry an Emotion-Pleasure motive boost.
 
+Dolls are programmed to die if food remains under 10 for longer than three game days.
+
 #### Drink
 
 The Drink submotive is fulfilled by drinking anything liquid (that is edible :v). Water fulfills Drink the most, but does not increase the Emotion-Pleasure submotive like a soda or juice does.
+
+Dolls are programmed to die if drink remains under 10 for longer than one game day.
+
+## Beauty
+
+This motive represents how clean and well-maintained your doll is.
+
+### Submotives
+
+#### Odor
+
+The Odor submotive decays at a steady pace throughout the day, or faster if doing dirty jobs such as changing oil on a car. This motive may be brought back to 100 by taking a shower, or washing hands.
+
+#### Dental
+
+The Dental submotive decays depending on the *type* of food a doll eats, how often it eats, and how often it brushes its teeth. Teeth brushing can be done at sinks or medicine cabinets, and refills the Dental rating to 100.
+
+If the Dental rating stays below 10 for an extended period of time, the doll will begin having trouble eating, and will need to call and visit the dentist: a **very** expensive proposition.
+
 
