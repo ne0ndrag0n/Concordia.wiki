@@ -86,7 +86,7 @@ If Activity is at 10 or less for an extended period of time, your doll has an in
 
 The Nutrition submotive details not how much your doll eats, but the *quality* of what it eats. Nutrition is increased by choosing better (and more expensive) foods like fruits and vegetables, and lessened by choosing foods like meats and candy.
 
-If Nutrition is at 10 or less for an extended period of time, your doll has an increased probability of sickness, and an increased probability of serious health events such as stroke or sudden death. Additionally, poor nutrition will cause the Pain submotive to decay slightly when it ordinarily would not.
+If Nutrition is at 10 or less for an extended period of time, your doll has an increased probability of sickness, and an increased probability of serious health events such as stroke or sudden death. Additionally, poor nutrition will cause the Pain submotive to decay slightly when it ordinarily would not. Depending on Motive Modifiers such as Disability, Pain may also simply go away with time.
 
 #### Pain
 
