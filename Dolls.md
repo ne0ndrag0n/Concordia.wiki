@@ -54,3 +54,7 @@ Niceness determines how nice a doll is to other dolls. This trait is unaffected 
 ### Transgender/Cisgender
 
 This is a **hidden** personality trait that dictates how comfortable a doll is with its assigned sex. Dolls are ordinarily 100% cisgender unless you use tucked-away features in the Doll Creator to make them more transgender. Transgender dolls are more likely to defy expectations of their assigned sex, such as clothing choices, preferences, and social interactions, making it more challenging to play as the character.
+
+### Neurotypical/Autistic
+
+This is a **hidden** personality trait that dictates how skillful a doll is with social interaction. Dolls are ordinarily 100% neurotypical unless you use tucked-away features in the Doll Creator to make them more autistic. Autistic dolls are more likely to flout social convention, frequently embarrassing themselves in front of others and in interactions with other dolls.
