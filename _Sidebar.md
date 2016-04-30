@@ -3,8 +3,8 @@
 **High-Level Concepts**
 * [[Dolls|Dolls]]
   * [[Overview|Dolls#high-level-overview]]
-    * [[Traits|Dolls#traits]]
-    * [[Personality|Dolls#personality]]
+    * [[Physical Traits|Dolls#physical-traits]]
+    * [[Personality Traits|Dolls#personality-traits]]
 * [[Life Scenarios|Life-Scenarios]]
 
 **Technical Design**
