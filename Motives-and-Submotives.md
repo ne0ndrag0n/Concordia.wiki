@@ -46,4 +46,15 @@ The Dental submotive decays depending on the *type* of food a doll eats, how oft
 
 If the Dental rating stays below 10 for an extended period of time, the doll will begin having trouble eating, and will need to call and visit the dentist: a **very** expensive proposition.
 
+## Bathroom
+
+This motive details the excretory needs of your doll.
+
+### Submotives
+
+#### "Number 1"
+"Number 1" is the euphemistic term for urine; this submotive decreases depending on the drinks your doll consumes, and the bathroom items your doll uses.
+
+#### "Number 2"
+"Number 2" is the euphemistic term for faeces; this submotive decreases depending on the food your doll eats, and the bathroom items your doll uses.
 
