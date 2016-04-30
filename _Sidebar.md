@@ -5,6 +5,7 @@
   * [[Overview|Dolls#high-level-overview]]
     * [[Physical Traits|Dolls#physical-traits]]
     * [[Personality Traits|Dolls#personality-traits]]
+  * [[Motives and Submotives|Motives-and-Submotives]]
 * [[Life Scenarios|Life-Scenarios]]
 
 **Technical Design**
