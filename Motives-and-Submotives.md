@@ -36,9 +36,9 @@ This motive represents how clean and well-maintained your doll is.
 
 ### Submotives
 
-#### Odor
+#### Cleanliness
 
-The Odor submotive decays at a steady pace throughout the day, or faster if doing dirty jobs such as changing oil on a car. This motive may be brought back to 100 by taking a shower, or washing hands.
+The Cleanliness submotive decays at a steady pace throughout the day, or faster if doing dirty jobs such as changing oil on a car. This motive may be brought back to 100 by taking a shower, or washing hands.
 
 #### Dental
 
