@@ -105,3 +105,36 @@ If Sleep is at 10 or less for one hour, the doll will collapse on the ground to 
 The Sobriety submotive spends most of its time at the 100 level. However, certain articles of drink, as well as items from the medicine cabinet, may lower sobriety.
 
 If Sobriety is at 10 or less for an extended period of time, the doll risks being poisioned, and needing to go to the hospital. If Sobriety is at 10 or less and the doll goes out for a drive, the doll risks the chance of a car accident, or going to jail.
+
+## Emotion
+
+This motive details the social and emotional needs of your doll. These are fulfilled VERY differently depending on the type of doll you use, its personality traits, and its Motive Modifiers.
+
+### Submotives
+
+#### Social
+
+The social submotive decays the longer your doll does not interact positively with other dolls. When a positive interaction is recorded by the engine, your doll's Social submotive will increase at a rate proportional to how similar they are to the other doll.
+
+* Social decays slower for introverted dolls.
+* Social is more difficult to fulfill in autistic dolls, as interactions with others frequently fail or have a negative outcome.
+* Social is best fulfilled person to person; hermit dolls may increase Social slightly by using items such as the computer or the telephone, but it will not be enough to keep the pace with the natural decay rate.
+
+#### Belonging
+
+Belonging is similar to social, but measures the doll's need for *romantic, interpersonal* relationships with other dolls. Belonging is a sense of being loved and appreciated. It decays the longer your doll does not engage in highly personal, earned interactions with other dolls.
+
+* Belonging decays slower for introverted dolls
+* Belonging decays very quickly in autistic dolls, as they are more likely to have no romantic relationships.
+* Ordinary male dolls fulfill their sense of belonging with female dolls, and vice-versa. They may choose to have romantic interactions with the same-sex, but they will not increase Belonging unless the doll is at least slightly homosexual.
+* As you could probably imagine, using the gently-titled "Mate" interaction with another doll is the most effective romantic interaction, immediately bringing Belonging to a score of 100.
+
+#### Confidence
+
+Confidence is a measure of how likely an individual's social interactions will succeed. What gives a doll confidence is HIGHLY variable and dependent on Motive Modifiers, Physical Traits, and Personality Traits. Confidence naturally decays unless regular steps are taken to keep it in the green.
+
+There are some "universal" Confidence builders in the game, such as practicing a speech in front of a mirror, or using object interactions that increase the doll's cleanliness or eating better. However, Confidence is highly subjective, and knowing about your doll will help it pick the right Confidence-building activities for it. Picking the wrong activities may be a waste of time at best, not increasing confidence, or at worst may actualy *decrease* confidence.
+
+Examples:
+* Logical dolls derive confidence from analytical activities such as playing chess or solving mathematical theorems on the bookshelf. Emotional dolls derive confidence from painting, creating music, or sculpting statues. If a doll is solidly logical (0) or solidly emotional (5), engaging in the opposite activity will *decrease* Confidence.
+* Male dolls will derive confidence from using the weight machine (as well as increased Activity), but female dolls will not. The effect will be opposite to their sex depending on the doll's transgender rating; dolls born male will not derive confidence more and more as they are more and more transgender, and vice versa. Transgender dolls have the option to pick clothes for both sexes using armories and drawers. The more transgender they are, the more they derive confidence from choosing fashions of the opposite sex. For fully-transgender dolls (ranking internally at 5), picking clothes of their birth sex will *decrease* Confidence.
