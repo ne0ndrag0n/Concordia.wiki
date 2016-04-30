@@ -138,3 +138,7 @@ There are some "universal" Confidence builders in the game, such as practicing a
 Examples:
 * Logical dolls derive confidence from analytical activities such as playing chess or solving mathematical theorems on the bookshelf. Emotional dolls derive confidence from painting, creating music, or sculpting statues. If a doll is solidly logical (0) or solidly emotional (5), engaging in the opposite activity will *decrease* Confidence.
 * Male dolls will derive confidence from using the weight machine (as well as increased Activity), but female dolls will not. The effect will be opposite to their sex depending on the doll's transgender rating; dolls born male will not derive confidence more and more as they are more and more transgender, and vice versa. Transgender dolls have the option to pick clothes for both sexes using armories and drawers. The more transgender they are, the more they derive confidence from choosing fashions of the opposite sex. For fully-transgender dolls (ranking internally at 5), picking clothes of their birth sex will *decrease* Confidence.
+
+#### Boredom
+
+Boredom is a motive that decays throughout the day, and is remedied by using "fun" objects. What remedies boredom the best will also depend on intrinsic traits and Motive Modifiers in a doll.
