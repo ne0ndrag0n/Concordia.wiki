@@ -57,11 +57,13 @@ Niceness determines how nice a doll is to other dolls. This trait is unaffected 
 
 ### Atypical Personality Traits
 
-The **atypical** traits are ordinary personality traits that most dolls will have set to 1 by default, meaning that their variation or presence reflects an extraordinary talent, mental condition, or some other atypical aspect of personality. Having atypical personality traits means you are more likely not to "fit in" with other dolls, adding an element of challenge to the game. Setting atypical personality traits requires the user go out of their way to add them, making their appeal to most players niche.
+The **atypical** traits are ordinary personality traits that most dolls will have set to 1 by default, meaning that their variation or presence reflects an extraordinary talent, mental condition, or some other atypical aspect of personality. Having atypical personality traits means you are more likely not to "fit in" with other dolls or even the game world itself. This adds additional challenge to the game while also opening up unique options on game objects and experiences with other dolls.
 
 ### Cisgender/Transgender
 
 This is a **hidden** personality trait that dictates how comfortable a doll is with its assigned sex. Dolls are ordinarily 100% cisgender unless you use tucked-away features in the Doll Creator to make them more transgender. Transgender dolls are more likely to defy expectations of their assigned sex, such as clothing choices, preferences, and social interactions, making it more challenging to play as the character.
+
+* Transgender dolls have both male and female fashion choices when selecting armories/drawers. The higher their transgender ranking, the more a negative mood impact will occur when selecting clothing of their birth sex.
 
 ### Neurotypical/Autistic
 
