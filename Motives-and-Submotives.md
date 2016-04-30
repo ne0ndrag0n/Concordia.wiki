@@ -46,6 +46,14 @@ The Dental submotive decays depending on the *type* of food a doll eats, how oft
 
 If the Dental rating stays below 10 for an extended period of time, the doll will begin having trouble eating, and will need to call and visit the dentist: a **very** expensive proposition.
 
+#### Grooming
+
+The Grooming submotive decays naturally during the day and is increased in ways highly specific to a doll's sex.
+
+* For male dolls, grooming level is remedied by shaving face at sinks and combing hair.
+* For female dolls, grooming level is remedied by shaving legs in the tub and applying makeup.
+* For transgender dolls, all gender-stereotyped interactions are open to them, and performing opposite-sexed interactions has a positive effect proportional to their 1-to-5 transgender level. Decay is also affected as well; transgender female dolls decay faster both due to facial hair and leg hair, and must regularly do both.
+
 ## Bathroom
 
 This motive details the excretory needs of your doll.
