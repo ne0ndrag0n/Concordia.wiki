@@ -112,9 +112,9 @@ This motive details the social and emotional needs of your doll. These are fulfi
 
 ### Submotives
 
-#### Boredom
+#### Pleasure
 
-Boredom is a motive that decays throughout the day, and is remedied by using "fun" objects. What remedies boredom the best will also depend on intrinsic traits and Motive Modifiers in a doll.
+Pleasure is a motive that decays throughout the day, and is remedied by using "fun" objects or eating "fun" foods. What remedies boredom the best will also depend on intrinsic traits and Motive Modifiers in a doll.
 
 #### Environment
 
