@@ -6,7 +6,7 @@ Dolls are player characters and non-player characters with various basic needs. 
 
 Dolls are both user-controlled and artificially intelligent. It should be possible to leave the game alone and have dolls attend to their needs using available objects and resources on the lot. Simultaneously, it should be possible to entirely control a doll the user plays as, although if left alone, the doll should revert to appeasing its base instincts.
 
-## Traits
+## Physical Traits
 
 Players may create dolls with a wide variety of customisable traits. Traits describe immutable and intrinsic physical properties (like age). There should be enough permutations of traits so that very few (or even no) two dolls are alike. All player characters in the game are 2D sprites along four axes: this will need to be balanced against the cost of art commissions to produce each trait variation.
 
@@ -26,32 +26,40 @@ Dolls will have various age steps; these age steps will require different models
 
 Dolls can be either male or female; how closely they adhere to this falls under the "Gender" personality trait (see below).
 
-## Personality
+## Personality Traits
 
 Personality determines how the doll will interact with the world around it, what will be easier and harder for the doll, and what other types of dolls they best interact with. Whereas traits describe the physical properties of a doll, its personality describes its mental properties.
 
 When objects broadcast what they offer to an NPC or inactive player character, these dimensions of personality are used to determine which broadcast the NPC should honour relative to its base needs. Each personality element ranges from 1 to 5, 5 being the maximum.
 
-### Lazy/Active
+### Typical Personality Traits
+
+The **typical** personality traits are ones every doll has a unique variation of. These traits are more likely to vary doll-to-doll. Typical personality traits are selectable upfront while creating Dolls.
+
+#### Lazy/Active
 This range determines how lazy a doll is. Laziness makes a doll more likely not to exercise or select tasks requiring physical effort. 
 
 Obese individuals are more likely to be lazier. Younger dolls are inherently lazy, and lose one to two laziness points as they grow older.
 
-### Logical/Emotional
+#### Logical/Emotional
 
 This range determines whether or not a doll is logical, analytical, and mathematical as opposed to emotional and creative. 
 
 Male sex is more likely to be logical and creative, whereas female sex is more likely to be creative and emotional. Younger ages are less logical, and logicality increases by one to two points as dolls grow older.
 
-### Extrovert/Introvert
+#### Extrovert/Introvert
 
 Extraversion describes how much this doll craves interaction with other dolls. Dolls with higher extraversion will grow lonelier quickly, while dolls who are more introverted will grow annoyed with repeat social interaction.
 
-### Nice/Mean
+#### Nice/Mean
 
 Niceness determines how nice a doll is to other dolls. This trait is unaffected by any intrinsic trait or other personality element.
 
-### Transgender/Cisgender
+### Atypical Personality Traits
+
+The **atypical** traits are ordinary personality traits that most dolls will have set to 1 by default, meaning that their variation or presence reflects an extraordinary talent, mental condition, or some other atypical aspect of personality. Having atypical personality traits means you are more likely not to "fit in" with other dolls, adding an element of challenge to the game. Setting atypical personality traits requires the user go out of their way to add them, making their appeal to most players niche.
+
+### Cisgender/Transgender
 
 This is a **hidden** personality trait that dictates how comfortable a doll is with its assigned sex. Dolls are ordinarily 100% cisgender unless you use tucked-away features in the Doll Creator to make them more transgender. Transgender dolls are more likely to defy expectations of their assigned sex, such as clothing choices, preferences, and social interactions, making it more challenging to play as the character.
 
