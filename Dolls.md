@@ -61,7 +61,11 @@ The **atypical** traits are ordinary personality traits that most dolls will hav
 
 ### Heterosexual/Homosexual
 
+This trait dictates the romantic preference for the doll. The higher this trait is, the more they prefer dolls of the same sex.
 
+* Dolls with a higher homosexual rating are more likely to make romantic passes at other dolls of the same sex.
+* Dolls with a higher homosexual rating derive less fulfillment with the opposite sex.
+* Dolls who are more homosexual are more likely to fail at romantic interactions with the opposite sex, despite a high "Confidence" submotive or otherwise good mood.
 
 ### Cisgender/Transgender
 
