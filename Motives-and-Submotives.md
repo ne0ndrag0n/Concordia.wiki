@@ -63,6 +63,39 @@ This motive details the excretory needs of your doll.
 #### "Number 1"
 "Number 1" is the euphemistic term for urine; this submotive decreases depending on the drinks your doll consumes, and the bathroom items your doll uses.
 
+If "Number 1" is 10 or worse for longer than eight hours, the doll will simply leave a yellow puddle on the ground. Additionally, cleanliness will drop.
+
 #### "Number 2"
 "Number 2" is the euphemistic term for faeces; this submotive decreases depending on the food your doll eats, and the bathroom items your doll uses.
 
+If "Number 2" is 10 or worse for longer than eight hours, the doll will simply leave a brown...erm, item...on the ground. Additionally, cleanliness will drop.
+
+## Fitness
+
+Fitness details the exercise needs of your doll, and its physical health.
+
+### Submotives
+
+#### Activity
+
+The Activity submotive decays the longer your doll does not move. Activity may be increased by performing any exercise, simply walking, or otherwise staying on its feet.
+
+If Activity is at 10 or less for an extended period of time, your doll has an increased probability of sickness, and an increased probability of serious health events such as stroke or sudden death. 
+
+#### Pain
+
+The Pain submotive ordinarily stays at 100 for most of the time, however, certain activities such as strenuous exercise may increase pain (muscle soreness after lifting, etc). Dolls with physical disabilities, or dolls that come back from the dentist, may also have naturally decaying Pain submotives. Pain may be remedied by taking pain medicines at a medicine cabinet or countertop drawer, however, a doll may grow addicted.
+
+If Pain is at 10 or less (meaning worse pain) for an extended period of time, a doll may begin using hidden interactions on items around the house to attempt suicide. Engine-wise, these items advertise an immediate drop in the Pain submotive to dolls, but also kill the player. This includes overdosing on items in the medicine cabinet, sitting in running cars if they are in garages, and dropping hairdryers into the tub. The worse pain is and the longer it goes on, the more often your doll will autonomously choose suicidal interactions that will need to be manually cancelled by the player.
+
+#### Sleep
+
+The Sleep submotive details the sleep needs of your doll. Sleep decays at a steady pace throughout the day, or faster if engaging in activities that increase the Activity level of a doll. Sleep may be remedied by using beds or couches.
+
+If Sleep is at 10 or less for one hour, the doll will collapse on the ground to sleep. If Sleep is 10 or less and the doll goes out for a drive, the doll risks the chance of a car accident, or going to jail.
+
+#### Sobriety
+
+The Sobriety submotive spends most of its time at the 100 level. However, certain articles of drink, as well as items from the medicine cabinet, may lower sobriety.
+
+If Sobriety is at 10 or less for an extended period of time, the doll risks being poisioned, and needing to go to the hospital. If Sobriety is at 10 or less and the doll goes out for a drive, the doll risks the chance of a car accident, or going to jail.
