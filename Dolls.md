@@ -28,7 +28,7 @@ Dolls can be either male or female; how closely they adhere to this falls under 
 
 ## Personality
 
-Personality determines how the doll will interact with the world around it, what will be easier and harder for the doll, and what other types of dolls they best interact with. 
+Personality determines how the doll will interact with the world around it, what will be easier and harder for the doll, and what other types of dolls they best interact with. Whereas traits describe the physical properties of a doll, its personality describes its mental properties.
 
 When objects broadcast what they offer to an NPC or inactive player character, these dimensions of personality are used to determine which broadcast the NPC should honour relative to its base needs. Each personality element ranges from 1 to 5, 5 being the maximum.
 
