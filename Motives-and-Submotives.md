@@ -1,4 +1,4 @@
-The life, health, and performance of a doll is strongly influenced by its **motives and submotives**.
+The life, health, and performance of a doll is strongly influenced by its **motives and submotives**. They are common traits all dolls share.
 
 # Motives
 
