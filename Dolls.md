@@ -8,7 +8,7 @@ Dolls are both user-controlled and artificially intelligent. It should be possib
 
 ## Traits
 
-Players may create dolls with a wide variety of customisable traits. Some traits are immutable and intrinsic (like age). There should be enough permutations of traits so that very few (or even no) two dolls are alike. All player characters in the game are 2D sprites along four axes: this will need to be balanced against the cost of art commissions to produce each trait variation.
+Players may create dolls with a wide variety of customisable traits. Traits describe immutable and intrinsic physical properties (like age). There should be enough permutations of traits so that very few (or even no) two dolls are alike. All player characters in the game are 2D sprites along four axes: this will need to be balanced against the cost of art commissions to produce each trait variation.
 
 ### Race
 
@@ -18,10 +18,6 @@ Race is a bit difficult to represent in simplistic player character sprites, so 
 
 Dolls vary in both height and weight, providing a series of selectable body types. Should probably be restricted to a series of three steps of height (dwarf, normal, tall), and three steps of weight (anorexic, normal, obese).
 
-### Hair Style/Colour
-
-Probably going to go for five unique types of hair style. Repaletting hair should be trivial, so don't worry about hair colour as long as the greyscale model of the hair style is amenable to two to three shades of a particular colour. 
-
 ### Age
 
 Dolls will have various age steps; these age steps will require different models for the player character as well.
@@ -29,12 +25,6 @@ Dolls will have various age steps; these age steps will require different models
 ### Sex 
 
 Dolls can be either male or female; how closely they adhere to this falls under the "Gender" personality trait (see below).
-
-### Clothing
-
-Clothing will be the most expensive part of providing each model, since clothing will need to fit height, weight, age, and gender metrics. Clothing can be repaletted as well to provide additional colours from the same sprite.
-
-The type of clothing a doll is willing to wear depends on its personality and its traits. For example, normal male/female dolls will wear clothes congruent with their sex, while gender-variant dolls will be more willing to crossdress. Fat dolls will only wear clothes that can fit them. Dolls who are more creative are more likely to want "alternative" style fashion.
 
 ## Personality
 
