@@ -112,6 +112,14 @@ This motive details the social and emotional needs of your doll. These are fulfi
 
 ### Submotives
 
+#### Boredom
+
+Boredom is a motive that decays throughout the day, and is remedied by using "fun" objects. What remedies boredom the best will also depend on intrinsic traits and Motive Modifiers in a doll.
+
+#### Environment
+
+The Environment submotive is a special category of motive that increases and decreases depending on the current environment your doll is standing in. If the environment is dirty, dimly-lit, and boring...Environment will remain low and drag down your doll's overall Health score.
+
 #### Social
 
 The social submotive decays the longer your doll does not interact positively with other dolls. When a positive interaction is recorded by the engine, your doll's Social submotive will increase at a rate proportional to how similar they are to the other doll.
@@ -138,7 +146,3 @@ There are some "universal" Confidence builders in the game, such as practicing a
 Examples:
 * Logical dolls derive confidence from analytical activities such as playing chess or solving mathematical theorems on the bookshelf. Emotional dolls derive confidence from painting, creating music, or sculpting statues. If a doll is solidly logical (0) or solidly emotional (5), engaging in the opposite activity will *decrease* Confidence.
 * Male dolls will derive confidence from using the weight machine (as well as increased Activity), but female dolls will not. The effect will be opposite to their sex depending on the doll's transgender rating; dolls born male will not derive confidence more and more as they are more and more transgender, and vice versa. Transgender dolls have the option to pick clothes for both sexes using armories and drawers. The more transgender they are, the more they derive confidence from choosing fashions of the opposite sex. For fully-transgender dolls (ranking internally at 5), picking clothes of their birth sex will *decrease* Confidence.
-
-#### Boredom
-
-Boredom is a motive that decays throughout the day, and is remedied by using "fun" objects. What remedies boredom the best will also depend on intrinsic traits and Motive Modifiers in a doll.
