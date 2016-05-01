@@ -22,14 +22,13 @@ Nourishment represents what a doll must consume in order to stay healthy.
 
 The Food submotive is fulfilled by eating solid articles of food. These may be found in the refrigerator, or takeout ordered on the phone or computer. Healthier foods will fulfill hunger better, but are more expensive, and do not carry an Emotion-Pleasure motive boost.
 
-##### Special Attributes
-* Dolls will die if hunger remains below 10 for three game days.
+Dolls will die if food remains below 10 for three game days.
 
 #### Drink
 
 The Drink submotive is fulfilled by drinking anything liquid (that is edible :v). Water fulfills Drink the most, but does not increase the Emotion-Pleasure submotive like a soda or juice does.
 
-Dolls are programmed to die if drink remains under 10 for longer than one game day.
+Dolls will die if drink remains below 10 for one game day.
 
 ## Beauty
 
