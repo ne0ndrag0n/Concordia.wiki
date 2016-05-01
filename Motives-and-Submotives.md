@@ -150,3 +150,5 @@ Examples:
 # Technical Notes
 
 Motives are actually implemented as "motive groups", or named Lua tables containing the individual submotives. The motive group values are calculated and displayed as an average of the submotives in this group. The individual submotives within each group are descendants of `system.motive.base`, and the basic BlueBear game modpack implements them within the namespace `game.motive`.
+
+Motives decay at varying rates depending on properties of the doll, their current queued action, and the motive itself. Motives have a `decay` method that is called once every game second (30 ticks). `decay` decides whether or not to decay, and by how much. `decay` also is responsible for particular actions that occur during a decay process, such as killing a doll that has been starving for too long.
