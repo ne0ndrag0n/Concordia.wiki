@@ -17,4 +17,4 @@
 * [[Event Bus|Event-Bus]]
 * [[Development Notes|Development-Notes]]
   * [[Quick Coding Style Guide|Development-Notes#quick-coding-style-guide]]
-  * [[Branching#branching]]
+  * [[Branching|Development-Notes#branching]]
