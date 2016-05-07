@@ -16,5 +16,5 @@
   * [[Luasphere Helpers|The-Luasphere#luasphere-helpers]]
 * [[Event Bus|Event-Bus]]
 * [[Development Notes|Development-Notes]]
-  * [[Quick Coding Style Guide|Development-Notes#quick-coding-style-guide]]
+  * [[Quick Coding Guide|Development-Notes#quick-coding-guide]]
   * [[Branching|Development-Notes#branching]]
