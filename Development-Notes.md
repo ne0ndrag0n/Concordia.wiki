@@ -2,14 +2,15 @@ This page chronicles miscellaneous, ongoing issues with development.
 
 The major, ongoing issues will be listed under this page.
 
-# Quick Coding Style Guide
+# Quick Coding Guide
 
-This still needs to be written up, but here is a quick style guide as of 15 Jun 2015.
+This still needs to be written up, but here is a quick guide as of 7 May 2016.
 
 * 1TBS in C++
 * Tabs for indentation and spaces for alignment
 * PascalCase for object classes in both C++ and Lua. camelCase for object methods and variables in C++; Lua objects will use all-lowercase with underscore spacing to match Lua convention.
 * Judicious use of dependencies; only add things that are deeply theoretical and done better by others (noise generation) or essential for quick-start (SFML).
+* When working with the Lua stack: large, involved methods in C++ that use the Lua stack should comment the status of the stack after each operation in a comment, to make maintenance of methods that use the Lua stack much, much easier.
 
 # Branching
 
