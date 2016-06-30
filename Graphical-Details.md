@@ -8,6 +8,6 @@ BlueBear maintains an internal registry-slash-cache of `GFXModel` objects which 
 `GFXModel` objects exist as Lua stemcells. The game engine will never remove a `GFXModel` instance, except when the game is over. Therefore, you do not have to worry about a `GFXModel` coming into and out of existence.
 
 # GFXInstance
-When your Lua lot entity has a reference to a `GFXModel`, it may now place an instance of this entity anywhere on the lot. You may do this by calling `self.place_model`, which in turn will proxy to `bluebear.lot.place_gfxinstance`. `place_gfxinstance` accepts a series of coordinates and a reference to the LotEntity. 
+When your Lua lot entity has a reference to a `GFXModel`, it may now place an instance of this entity anywhere on the lot. You may do this by calling `self.place_model`, which in turn will proxy to `bluebear.lot.place_gfxinstance`. `place_gfxinstance` accepts a `GFXModel`, a series of coordinates, and a reference to the LotEntity. It returns a stemcell which your object can keep track of and modify as needed.
 
 `GFXInstance` objects exist as Lua stemcells. The game engine typically will not remove `GFXInstance` objects from the lot on its own, unless the lot entity crashes and is no longer able to execute. For this reason, do not pass `GFXInstance` objects around to other lot entities; they are not guaranteed to be present at all times.
