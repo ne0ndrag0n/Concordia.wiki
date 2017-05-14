@@ -34,26 +34,32 @@ When objects broadcast what they offer to an NPC or inactive player character, t
 
 ### Typical Personality Traits
 
-The **typical** personality traits are ones every doll has a unique variation of. These traits are more likely to vary doll-to-doll. Typical personality traits are selectable upfront while creating Dolls.
+The **typical** personality traits are ones every doll has a unique variation of. These traits are more likely to vary doll-to-doll. Typical personality traits are selectable upfront while creating Dolls. These are based on the "Big Five" personality traits frequently used by psychologists.
 
-#### Lazy/Active
-This range determines how lazy a doll is. Laziness makes a doll more likely not to exercise or select tasks requiring physical effort. 
+#### Curiosity
+##### Ranges from: Cautious to Curious
 
-Obese individuals are more likely to be lazier. Younger dolls are inherently lazy, and lose one to two laziness points as they grow older.
+This measures a doll's openness to experience. Curious dolls will be more willing to try new experiences, whereas cautious dolls will adhere to routine and look down upon more novel forms of expression.
 
-#### Logical/Emotional
+#### Conscientiousness
+##### Ranges from: Carefree to Organized
 
-This range determines whether or not a doll is logical, analytical, and mathematical as opposed to emotional and creative. 
+This measures a doll's self-discipline and organization. Organized dolls are more likely to succeed in school/career, whereas carefree dolls are more likely to succeed in creative endeavors or entrepreneurship.
 
-Male sex is more likely to be logical and creative, whereas female sex is more likely to be creative and emotional. Younger ages are less logical, and logicality increases by one to two points as dolls grow older.
+#### Extraversion
+##### Ranges from: Reserved to Outgoing
 
-#### Extrovert/Introvert
+This measures a doll's willingness to engage in social situations. More reserved dolls decay their Emotion/Social submotive slower, and may actually cause it to begin decaying when faced with overwhelming extraversion. Outgoing dolls derive this submotive more directly from frequent interaction with dolls.
 
-Extraversion describes how much this doll craves interaction with other dolls. Dolls with higher extraversion will grow lonelier quickly, while dolls who are more introverted will grow annoyed with repeat social interaction.
+#### Agreeableness
+##### Ranges from: Detached to Compassionate
 
-#### Nice/Mean
+This measures a doll's "niceness" to others. While interactions are most influenced by mood, agreeableness determines the level of suspicion and difficulty in achieving successful interactions with the character.
 
-Niceness determines how nice a doll is to other dolls. This trait is unaffected by any intrinsic trait or other personality element.
+#### Neuroticism
+##### Ranges from: Sensitive to Confident
+
+This is a quick measure of a doll's emotional stability. 
 
 ### Atypical Personality Traits
 
@@ -75,12 +81,3 @@ This trait dictates how comfortable a doll is with its assigned sex. Dolls are o
 * Transgender dolls have the option to take hormones when selecting medicine cabinets. The higher their transgender rating, the more a negative mood impact will occur without regularly using the hormones.
 * Job interviews are more likely to fail with a higher transgender rating.
 * Transgender children are more likely to come home from school with injuries from bullying and a decreased "Confidence" submotive.
-
-### Neurotypical/Autistic
-
-This trait dictates how skillful a doll is with social interaction. Dolls are ordinarily 100% neurotypical unless you use tucked-away features in the Doll Creator to make them more autistic. Autistic dolls are more likely to flout social convention, frequently embarrassing themselves in front of others and in interactions with other dolls.
-
-* Autistic dolls are more likely to have failed social interactions. The higher their autistic ranking, the more of a negative impact this has.
-* The "Confidence" submotive is very difficult to maintain. Autistic dolls derive more of their confidence from logical tasks such as programming on the computer or solving mathematical theorems from the bookcase.
-* Job interviews are more likely to fail with a higher autistic rating.
-* Autistic children are more likely to come home from school with injuries from bullying and a decreased "Confidence" submotive.
