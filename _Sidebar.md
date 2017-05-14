@@ -1,4 +1,4 @@
-## BlueBear Wiki
+## Concordia Wiki
 
 **High-Level Concepts**
 * [[Dolls|Dolls]]
