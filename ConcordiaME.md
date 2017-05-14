@@ -1,6 +1,4 @@
-# ConcordiaME
-
-ConcordiaME (Concordia MarkupEngine) is the GUI model used in Concordia. It aims to be similar (but not identical to) HTML + JavaScript DOM, making it marginally familiar to frontend web developers.
+**ConcordiaME** (Concordia MarkupEngine) is the GUI model used in Concordia. It aims to be similar (but not identical to) HTML + JavaScript DOM, making it marginally familiar to frontend web developers.
 
 ## Basic Concepts
 
