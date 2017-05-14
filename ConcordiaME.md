@@ -11,4 +11,4 @@ It is recommended you attach a context to your game objects and keep the object 
 
     self.gui = bluebear.gui.create_gui_context()
 
-There is usually not a need to use more than one GUI context per object. For more information, see [[LuaGUIContext|Class-LuaGUIContext]]
+There is usually not a need to use more than one GUI context per object. For more information, see [[LuaGUIContext|Class-LuaGUIContext]].
