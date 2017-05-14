@@ -32,14 +32,14 @@ Personality determines how the doll will interact with the world around it, what
 
 When objects broadcast what they offer to an NPC or inactive player character, these dimensions of personality are used to determine which broadcast the NPC should honour relative to its base needs. Each personality element ranges from 1 to 5, 5 being the maximum.
 
-### Typical Personality Traits
+### Primary Personality Traits
 
-The **typical** personality traits are ones every doll has a unique variation of. These traits are more likely to vary doll-to-doll. Typical personality traits are selectable upfront while creating Dolls. These are based on the "Big Five" personality traits frequently used by psychologists.
+The **primary** personality traits are ones every doll has a unique variation of. These traits are more likely to vary doll-to-doll. Primary personality traits are selectable upfront while creating Dolls. These are based on the "Big Five" personality traits frequently used by psychologists.
 
 #### Curiosity
-##### Ranges from: Cautious to Curious
+##### Ranges from: Closed-minded to Curious
 
-This measures a doll's openness to experience. Curious dolls will be more willing to try new experiences, whereas cautious dolls will adhere to routine and look down upon more novel forms of expression.
+This measures a doll's openness to experience. Curious dolls will be more willing to try new experiences, whereas closed-minded dolls will adhere to routine and look down upon more novel forms of expression.
 
 #### Conscientiousness
 ##### Ranges from: Carefree to Organized
@@ -61,23 +61,29 @@ This measures a doll's "niceness" to others. While interactions are most influen
 
 This is a quick measure of a doll's emotional stability. 
 
-### Atypical Personality Traits
+### Intrinsics
 
-The **atypical** traits are ordinary personality traits that most dolls will have set to 1 by default, meaning that their variation or presence reflects an extraordinary talent, mental condition, or some other atypical aspect of personality. Having atypical personality traits means you are more likely not to "fit in" with other dolls or even the game world itself. This adds additional challenge to the game while also opening up unique options on game objects and experiences with other dolls.
+The **intrinsics** are behavioural modifiers attached to individual dolls that impact their interaction with the game world in ways beyond the five primary personality traits. Intrinsics cause dolls to act in ways that change their interactions with the world, socially and physically (motives), relative to a "normal" character. This adds additional challenge to the game while also opening up unique options on game objects and experiences with other dolls. Depending on the primary personality traits, characters may react to dolls with intrinsics in ways ranging from revulsion, to apathy, to objectification.
 
-### Heterosexual/Homosexual
+Intrinsic levels range from 1-5 like a standard personality trait, and also may contain certain flags that further customise the behaviour of the intrinsic on an individual.
 
-This trait dictates the romantic preference for the doll. The higher this trait is, the more they prefer dolls of the same sex.
+Typically, intrinsics are reserved as additional options selected on the Create-Me screen at the time of character creation, however, they can in theory be attached and removed by game objects in normal gameplay. However, owing to their name, the standard modpack set should not modify intrinsics.
 
-* Dolls with a higher homosexual rating are more likely to make romantic passes at other dolls of the same sex.
-* Dolls with a higher homosexual rating derive less fulfillment with the opposite sex.
-* Dolls who are more homosexual are more likely to fail at romantic interactions with the opposite sex, despite a high "Confidence" submotive or otherwise good mood.
+### Homosexuality
 
-### Cisgender/Transgender
+This intrinsic dictates a nonstandard romantic preference in the doll. The higher this trait is, the more they prefer dolls of the same sex. 
 
-This trait dictates how comfortable a doll is with its assigned sex. Dolls are ordinarily 100% cisgender unless you use tucked-away features in the Doll Creator to make them more transgender. Transgender dolls are more likely to defy expectations of their assigned sex, such as clothing choices, preferences, and social interactions, making it more challenging to play as the character.
+#### Differences
+* Dolls with this trait have different options for romantic interactions depending on the individual. Ranges 1-2 open up romantic interactions on the same sex for other dolls with a high relationship score. Range 3 opens up interactions with all dolls at any relationship score. Ranges 4-5 perform the inverse of 1-2; *opposite* sex romantic interactions begin requiring a high relationship score. 
+* Dolls with both the Homosexuality intrinsic and a high Curiosity personality trait will treat transgender characters (see below) as their identified gender and not as their birth sex.
+* The higher this intrinsic is, the more difficult it is to achieve a successful romantic interaction with the opposite sex.
+* The higher this intrinsic is, the more likely the character will suffer negative interactions at the hands of less curious dolls.
 
-* Transgender dolls have both male and female fashion choices when selecting armories/drawers. Their "Confidence" social submotive increases more when dressing as the opposite sex, making social interactions more likely to succeed.
-* Transgender dolls have the option to take hormones when selecting medicine cabinets. The higher their transgender rating, the more a negative mood impact will occur without regularly using the hormones.
+### Gender Identity
+
+This intrinsic dictates how comfortable a doll is with its assigned sex. Transgender dolls are more likely to defy expectations of their assigned sex, such as clothing choices, preferences, and social interactions.
+
+* Transgender dolls have both male and female fashion choices when selecting armories/drawers, depending on the level of the intrinsic. Levels 1-2 open up small, gender-nonconforming fashion choices such as makeup or hair styles. Level 3 makes all choices available to the player. Levels 4-5 perform the inverse of 1-2; choices conforming to the sex of the doll are more likely to be *unavailable*.
+* Their "Confidence" social submotive increases more when dressing as the opposite sex, making social interactions more likely to succeed. At level 3, all presentations help the character's confidence.
+* Transgender dolls have the option to take hormones when selecting medicine cabinets. The higher their transgender rating, the more a negative mood impact will occur without regularly using the hormones. At levels 1-2, the hormones do almost nothing; at levels 4-5, functioning without them can be impossible.
 * Job interviews are more likely to fail with a higher transgender rating.
-* Transgender children are more likely to come home from school with injuries from bullying and a decreased "Confidence" submotive.
