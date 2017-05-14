@@ -67,7 +67,7 @@ The **intrinsics** are behavioural modifiers attached to individual dolls that i
 
 Intrinsic levels range from 1-5 like a standard personality trait, and also may contain certain flags that further customise the behaviour of the intrinsic on an individual.
 
-Typically, intrinsics are reserved as additional options selected on the Create-Me screen at the time of character creation, however, they can in theory be attached and removed by game objects in normal gameplay. However, owing to their name, the standard modpack set should not modify intrinsics.
+Typically, intrinsics are reserved as additional options selected on the Create-Me screen at the time of character creation. Intrinsics cannot be changed or modified in the course of normal gameplay; they are there to stay. However, there are false promises made by various game objects/scenarios that purport to change intrinsics.
 
 ### Homosexuality
 
