@@ -1,5 +1,3 @@
-class **LuaGUIContext**
-
 A [[ConcordiaME]] context, or object that manages all GUI objects and interactions for your object or script.
 
 # Methods
