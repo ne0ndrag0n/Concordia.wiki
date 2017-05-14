@@ -2,7 +2,7 @@
 
 # High-Level Overview
 
-Dolls are player characters and non-player characters with various basic needs. Their interactions with the world and other dolls comprise the core tenet of BlueBear gameplay.
+Dolls are player characters and non-player characters with various basic needs. Their interactions with the world and other dolls comprise the core tenet of Concordia gameplay.
 
 Dolls are both user-controlled and artificially intelligent. It should be possible to leave the game alone and have dolls attend to their needs using available objects and resources on the lot. Simultaneously, it should be possible to entirely control a doll the user plays as, although if left alone, the doll should revert to appeasing its base instincts.
 
