@@ -17,7 +17,6 @@
   * [[Luasphere Helpers|The-Luasphere#luasphere-helpers]]
 * [[MarkupEngine]]
   * DOM Classes
-    * [[LuaGUIContext|class-LuaGUIContext]]
     * [[LuaElement|class-LuaElement]]
 * [[Event Bus|Events]]
 * [[Development Notes|Development-Notes]]
