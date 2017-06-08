@@ -1,4 +1,4 @@
-A [[MarkupEngine]] wrapper to an SFGUI `sfg::Widget`. The object forms a virtual DOM<sup>1</sup> around the widget, allowing you to manipulate and control widgets within a [[LuaGUIContext|class LuaGUIContext]] object.
+A [[MarkupEngine]] wrapper to an SFGUI `sfg::Widget`. The object forms a virtual DOM<sup>1</sup> around the widget, allowing you to manipulate and control widgets.
 
 **TODO**
 
