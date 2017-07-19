@@ -19,4 +19,4 @@ Every widget has different styles that can be applied to it. Internally, these a
 | `secondary-text-color`        | `#RRGGBBAA`                     | `#757575`          |
 | `icon-color`                  | `#RRGGBBAA`                     | `#FFFFFF`          |
 | `divider-color`               | `#RRGGBBAA`                     | `#BDBDBD`          |
-| `font`                        | `default`/`(any loaded font)`   | `default` (Roboto) |       
+| `font`                        | `default`/`(any loaded font)`   | `default` (Roboto) |
