@@ -11,14 +11,14 @@ Every widget has different styles that can be applied to it. Internally, these a
 |Key                            |Value                                             |Default             |
 |-------------------------------|--------------------------------------------------|--------------------|
 | `visibility`                  | `visible`/`hidden`                               | `visible`          |
-| `dark-primary-color`          | `#RRGGBBAA`                                      | `#0097A7`          |
-| `primary-color`               | `#RRGGBBAA`                                      | `#00BCD4`          |
-| `light-primary-color`         | `#RRGGBBAA`                                      | `#B2EBF2`          |
-| `accent-color`                | `#RRGGBBAA`                                      | `#9E9E9E`          |
-| `primary-text-color`          | `#RRGGBBAA`                                      | `#212121`          |
-| `secondary-text-color`        | `#RRGGBBAA`                                      | `#757575`          |
-| `icon-color`                  | `#RRGGBBAA`                                      | `#FFFFFF`          |
-| `divider-color`               | `#RRGGBBAA`                                      | `#BDBDBD`          |
+| `dark-primary-color`          | `#RRGGBBAA`                                      | `#0097A7FF`        |
+| `primary-color`               | `#RRGGBBAA`                                      | `#00BCD4FF`        |
+| `light-primary-color`         | `#RRGGBBAA`                                      | `#B2EBF2FF`        |
+| `accent-color`                | `#RRGGBBAA`                                      | `#9E9E9EFF`        |
+| `primary-text-color`          | `#RRGGBBAA`                                      | `#212121FF`        |
+| `secondary-text-color`        | `#RRGGBBAA`                                      | `#757575FF`        |
+| `icon-color`                  | `#RRGGBBAA`                                      | `#FFFFFFFF`        |
+| `divider-color`               | `#RRGGBBAA`                                      | `#BDBDBDFF`        |
 | `font`                        | `default`/(any loaded font)                      | `default` (Roboto) |
 | `flow`                        | `ltr`/`rtl`/`ttb`/`btt`/`none`                   | `ltr`              |
 | `left`                        | `3` <br>Warns if parent not `flow: none`         | `0`                |
