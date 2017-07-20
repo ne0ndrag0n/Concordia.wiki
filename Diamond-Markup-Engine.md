@@ -22,8 +22,8 @@ Every widget has different styles that can be applied to it. Internally, these a
 | `divider-color`               | `#RRGGBBAA`                                      | `#BDBDBDFF`        |
 | `font`                        | `default`/(any loaded font)                      | `default` (Roboto) |
 | `flow`                        | `ltr`/`rtl`/`ttb`/`btt`/`none`                   | `ltr`              |
-| `left`                        | `3` <br>Warns if parent not `flow: none`         | `0`                |
-| `top`                         | `3` <br>Warns if parent not `flow: none`         | `0`                |
+| `left`                        | `3`                                              | `0`                |
+| `top`                         | `3`                                              | `0`                |
 | `width`                       | `0.5` (percent)<br>`10` (parent `flow: none`)    | `1.0`              |
 | `height`                      | `0.5` (percent)<br>`10` (parent `flow: none`)    | `1.0`              |
 | `margin`                      | `3`                                              | `0`                |
