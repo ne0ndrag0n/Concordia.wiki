@@ -10,6 +10,7 @@ Every widget has different styles that can be applied to it. Internally, these a
 
 |Key                            |Value                                             |Default             |
 |-------------------------------|--------------------------------------------------|--------------------|
+| `z-order`                     | `0` to max unsigned int                          | `0`                |
 | `visibility`                  | `visible`/`hidden`                               | `visible`          |
 | `dark-primary-color`          | `#RRGGBBAA`                                      | `#0097A7FF`        |
 | `primary-color`               | `#RRGGBBAA`                                      | `#00BCD4FF`        |
