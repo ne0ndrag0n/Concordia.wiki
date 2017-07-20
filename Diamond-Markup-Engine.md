@@ -27,3 +27,5 @@ Every widget has different styles that can be applied to it. Internally, these a
 | `height`                      | `0.5` (percent)<br>`10` (parent `flow: none`)    | `1.0`              |
 | `margin`                      | `3`                                              | `0`                |
 | `padding`                     | `3`                                              | `5`                |
+| `vertical-align`              | `top`/`middle`/`bottom`                          | `middle`           |
+| `horizontal-align`            | `left`/`center`/`right`                          | `middle`           |
