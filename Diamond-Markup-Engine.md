@@ -20,6 +20,7 @@ Every widget has different styles that can be applied to it. Internally, these a
 | `secondary-text-color`        | `#RRGGBBAA`                                      | `#757575FF`        |
 | `icon-color`                  | `#RRGGBBAA`                                      | `#FFFFFFFF`        |
 | `divider-color`               | `#RRGGBBAA`                                      | `#BDBDBDFF`        |
+| `fill-color`                  | `#RRGGBBAA`                                      | `#FAFAFAFF`        |
 | `font`                        | `default`/(any loaded font)                      | `default` (Roboto) |
 | `flow`                        | `ltr`/`rtl`/`ttb`/`btt`/`none`                   | `ltr`              |
 | `left`                        | `3`                                              | `0`                |
