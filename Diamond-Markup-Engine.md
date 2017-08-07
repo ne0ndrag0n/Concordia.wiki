@@ -22,7 +22,7 @@ Every widget has different styles that can be applied to it. Internally, these a
 | `divider-color`               | `#RRGGBBAA`                                      | `#BDBDBDFF`        |
 | `fill-color`                  | `#RRGGBBAA`                                      | `#FAFAFAFF`        |
 | `font`                        | `default`/(any loaded font)                      | `default` (Roboto) |
-| `flow`                        | `ltr`/`rtl`/`ttb`/`btt`/                         | `ltr`              |
+| `flow`                        | `ltr`/`rtl`/`ttb`/`btt`                          | `ltr`              |
 | `position`                    | `flow`/`overlay`                                 | `flow`             |
 | `left`                        | `3`                                              | `0`                |
 | `top`                         | `3`                                              | `0`                |
