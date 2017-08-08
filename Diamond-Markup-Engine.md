@@ -28,7 +28,6 @@ Every widget has different styles that can be applied to it. Internally, these a
 | `top`                         | `3`                                              | `0`                |
 | `width`                       | `0.5` (percent)<br>`10` (`position: overlay`)    | `1.0`              |
 | `height`                      | `0.5` (percent)<br>`10` (`position: overlay`)    | `1.0`              |
-| `margin`                      | `3` or clockwise from top `0 1 2 3`              | `0`                |
 | `padding`                     | `3` or clockwise from top `0 1 2 3`              | `5`                |
 | `vertical-align`              | `top`/`middle`/`bottom`                          | `middle`           |
 | `horizontal-align`            | `left`/`center`/`right`                          | `middle`           |
